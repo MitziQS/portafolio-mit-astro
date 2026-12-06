@@ -31,9 +31,16 @@ _Última actualización: 6 dic 2026_
 
 - [x] Verificar dominio en Search Console
 - [x] Cambiar dominio de netlify.app a mitzisoria.com en el código
-- [ ] Merge a `main` y revisar que el sitemap diga mitzisoria.com
-- [ ] Enviar `sitemap-index.xml` en Search Console → Sitemaps
-- [ ] Solicitar indexación de `https://mitzisoria.com/`
-- [ ] Cambiar nombre en LinkedIn a "Mitzi Soria" (Quintero como nombre adicional, si existe el campo)
-- [ ] Google "Quitar contenido obsoleto" para la URL de LinkedIn
+- [x] Merge a `main` y revisar que el sitemap diga mitzisoria.com
+- [x] Enviar `sitemap-index.xml` en Search Console → Sitemaps
+- [x] Solicitar indexación de `https://mitzisoria.com/`
+- [x] Cambiar nombre en LinkedIn a "Mitzi Soria" (Quintero como nombre adicional, si existe el campo)
+- [x] Google "Quitar contenido obsoleto" para la URL de LinkedIn
 - [ ] Revisar en 2–4 semanas qué aparece al buscar "Mitzi Soria"
+- [ ] Revisar que el sitemap pase a Correcto en Search Console (si sigue en rojo después de 2–3 días, investigar)
+- [ ] Revisar estado de la solicitud de contenido obsoleto de LinkedIn
+- [ ] Revisar ramas `redesign-e` y `rediseno` antes de fusionar o borrar
+
+## Notas
+
+- **LinkedIn:** nombre Mitzi Soria, sitio web apunta a `https://mitzisoria.com`, descripción de The Brand Atelier reescrita el 6 dic 2026.
