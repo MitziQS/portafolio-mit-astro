@@ -37,9 +37,10 @@ _Última actualización: 6 dic 2026_
 - [x] Cambiar nombre en LinkedIn a "Mitzi Soria" (Quintero como nombre adicional, si existe el campo)
 - [x] Google "Quitar contenido obsoleto" para la URL de LinkedIn
 - [ ] Revisar en 2–4 semanas qué aparece al buscar "Mitzi Soria"
-- [ ] Revisar que el sitemap pase a Correcto en Search Console (si sigue en rojo después de 2–3 días, investigar)
+- [x] Revisar que el sitemap pase a Correcto en Search Console (quedó Correcto el 6 dic 2026, 4 páginas descubiertas)
 - [ ] Revisar estado de la solicitud de contenido obsoleto de LinkedIn
 - [ ] Revisar ramas `redesign-e` y `rediseno` antes de fusionar o borrar
+- [ ] Cambiar las URLs de los casos (`/projects/proyecto-1`, `-2`, `-3`) por nombres descriptivos, por ejemplo `/projects/justo-lo-de-siempre`, al retomar el rediseño de casos. Configurar redirecciones 301 en Netlify desde las URLs viejas para no romper links compartidos.
 
 ## Notas
 
