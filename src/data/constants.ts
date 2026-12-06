@@ -1,1 +1,1 @@
-export const URL = 'https://mitzisoria.netlify.app'
+export const URL = 'https://mitzisoria.com'
