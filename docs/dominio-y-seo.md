@@ -39,9 +39,10 @@ _Última actualización: 6 dic 2026_
 - [ ] Revisar en 2–4 semanas qué aparece al buscar "Mitzi Soria"
 - [x] Revisar que el sitemap pase a Correcto en Search Console (quedó Correcto el 6 dic 2026, 4 páginas descubiertas)
 - [ ] Revisar estado de la solicitud de contenido obsoleto de LinkedIn
-- [ ] Revisar ramas `redesign-e` y `rediseno` antes de fusionar o borrar
+- [x] Revisar ramas `redesign-e` y `rediseno` antes de fusionar o borrar
 - [ ] Cambiar las URLs de los casos (`/projects/proyecto-1`, `-2`, `-3`) por nombres descriptivos, por ejemplo `/projects/justo-lo-de-siempre`, al retomar el rediseño de casos. Configurar redirecciones 301 en Netlify desde las URLs viejas para no romper links compartidos.
 
 ## Notas
 
 - **LinkedIn:** nombre Mitzi Soria, sitio web apunta a `https://mitzisoria.com`, descripción de The Brand Atelier reescrita el 6 dic 2026.
+- **Ramas borradas el 6 dic 2026:** `redesign-e`, `rediseno` y `agent-and-pinning-node-22-f680` (todo estaba en main). Punto de referencia guardado como tag `rediseno-e-nov-2026`.
