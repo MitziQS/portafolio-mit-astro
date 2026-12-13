@@ -47,44 +47,71 @@
   "experience": {
     "title": "Experiencia laboral",
     "jobs": {
-      "jobs_title": ["Product Designer", "UX/UI Designer", "UX/UI Designer"],
+      "jobs_title": [
+        "Sr. UX/UI Designer",
+        "UX/UI Designer",
+        "Subdirectora de Diseño de Producto",
+        "Product Designer",
+        "Diseñadora de Producto"
+      ],
       "jobs_description": [
         {
-          "title": "Subdirección Diseño de Producto",
-          "organization": "Agencia de Transformación Digital y Telecomunicaciones",
-          "time": ["Abr 2025", "Mar 2026"],
+          "title": "Sr. UX/UI Designer · Experiencia del Nuevo Punto de Venta",
+          "organization": "Liverpool",
+          "time": ["May 2026"],
           "description": "",
           "list": [
-            "Lideré end-to-end el diseño del sistema nacional de identidad digital del Gobierno de México: credencial física, credencial digital en App MX y arquitectura de servicio que integra 8 dependencias federales entre identidad y salud (RENAPO, INE, IMSS, ISSSTE, PEMEX, ISSFAM, IMSS Bienestar, Bienestar), diseñado para escala nacional (~129M de mexicanos).",
-            "Definí el flujo de credencialización digital en App MX: captura de CURP, prueba de vida 1:1 contra Motor Biométrico, deduplicación, vinculación con Llave MX y emisión de credencial de identidad y salud, incluyendo reglas de seguridad por número de intentos y bloqueo de CURP por actividad de riesgo.",
-            "Diseñé el flujo presencial de enrolamiento en módulos del Bienestar (mayores y menores de edad) con captura biométrica multimodal en 4 modalidades (rostro, huellas, iris, firma), validación OTP y reglas de excepción para tutores legales.",
-            "Mapeé +8 flujos críticos en BPMN y especifiqué la arquitectura de +10 sistemas internos (Motor Biométrico, SICRED, Bitácora Nacional, RENAPO/SID, App MX, entre otros), traduciendo decisiones de diseño en +30 reglas de negocio, criterios de aceptación y contratos de microservicios para deduplicación, validación de identidad y prevención de suplantación.",
-            "Construí desde cero el Design System con responsive desktop y mobile, estándares WCAG 2.1 AA y librería de componentes adoptada por múltiples productos del ecosistema digital gubernamental."
+            "Diseño la experiencia del nuevo punto de venta de Liverpool en su migración a la plataforma Enactor (Comercio Unificado), un servicio a escala de ~28 mil puntos de cobro — POS fijos y móviles, kioscos y autocobro — entre Liverpool, Suburbia y boutiques.",
+            "A partir de las BRD del proyecto, analizo y creo user journeys para encontrar puntos de dolor, diseño flujos y prototipos funcionales de alta fidelidad (consulta de producto, inventario, bolsa de compra y promociones), documento reglas de negocio y casos límite, y valido en el sistema lo desarrollado.",
+            "Facilito sesiones con PM, configuradores y equipos de desarrollo de Liverpool y Enactor para alinear requerimientos funcionales y aterrizar los journeys en la configuración del sistema.",
+            "Co-creo con el equipo el Design System del nuevo punto de venta, alineando comportamientos e interacciones en comunicación constante bajo Scrum."
+          ],
+          "company": "Liverpool"
+        },
+        {
+          "title": "UX/UI Designer · Diseño de Flujos y Sistemas Financieros",
+          "organization": "HyperTech (consultoría)",
+          "time": ["Feb 2026", "May 2026"],
+          "description": "",
+          "list": [
+            "Diseñé la experiencia de 3 productos financieros web — portal bancario empresarial, BackOffice con 5 roles diferenciados y portal de usuario final — traduciendo manuales operativos en flujos, journeys y criterios de diseño por perfil.",
+            "Formalicé reglas de negocio y criterios de aceptación UX con negocio e ingeniería, e integré IA para iterar más rápido."
+          ],
+          "company": "HyperTech"
+        },
+        {
+          "title": "Subdirectora de Diseño de Producto · Identidad Digital Nacional",
+          "organization": "Agencia de Transformación Digital y Telecomunicaciones, Gobierno de México",
+          "time": ["Dic 2024", "Feb 2026"],
+          "description": "",
+          "list": [
+            "Lideré end-to-end el diseño del servicio nacional de identidad digital — credencial física, credencial digital en App MX y arquitectura de servicio que integra 8 dependencias federales (RENAPO, INE, IMSS, ISSSTE, entre otras) — a escala nacional (~129M de personas).",
+            "Diseñé y validé los flujos de credencialización digital y enrolamiento presencial (prueba de vida, biometría multimodal, OTP, reglas de excepción), equilibrando experiencia, seguridad y regulación.",
+            "Mapeé +8 flujos críticos en BPMN y sinteticé las decisiones de diseño en +30 reglas de negocio y criterios de aceptación para desarrollo.",
+            "Construí desde cero el Design System responsivo (WCAG 2.1 AA), adoptado por múltiples productos del ecosistema digital gubernamental."
           ],
           "company": "ATDT"
         },
         {
-          "title": "UX/UI Designer",
-          "organization": "Justo.mx",
+          "title": "Product Designer · Growth & Conversión",
+          "organization": "Jüsto",
           "time": ["Mar 2022", "Dic 2024"],
           "description": "",
           "list": [
-            "Diseñé y optimicé experiencias digitales para un supermercado 100% online con presencia internacional, colaborando estrechamente con equipos multifuncionales (PMs, desarrollo, marketing y CX).",
-            "Gestioné y evolucioné el UI Kit con +40 componentes, asegurando consistencia y escalabilidad en todo el producto.",
-            "Conduje investigaciones continuas (entrevistas, encuestas, pruebas de usabilidad) con al menos 5 usuarios por iteración, generando insights que impulsaron un crecimiento del 15% en adquisición de nuevos clientes.",
-            "Colaboré en la implementación de soluciones de diseño end to end, desde definición de visión hasta validación en producción, alineando objetivos de negocio con necesidades reales de los usuarios."
+            "Formulé, prioricé y validé hipótesis de producto en la Tribe de Growth mediante experimentos A/B, iterando con evidencia y reportando resultados en OKRs bi-semanales — +10 pts de conversión en checkout en México, +4 pts en Brasil y +15% en adquisición de nuevos usuarios.",
+            "Lideré investigación cualitativa en México y Brasil (entrevistas y pruebas de subrayado) para informar decisiones de contenido, arquitectura de información y conversión.",
+            "Conduje el ciclo completo de diseño — research, definición, prototipado, validación y entrega a desarrollo — y mantuve un UI Kit de +40 componentes durante 3 años."
           ],
-          "company": "Justo.mx"
+          "company": "Jüsto"
         },
         {
-          "title": "Diseñadora UX/UI",
+          "title": "Diseñadora de Producto · Experiencias Digitales",
           "organization": "Shark Think",
-          "time": ["Feb 2021", "Mar 2022"],
+          "time": ["Ene 2021", "Mar 2022"],
           "description": "",
           "list": [
-            "Proyecto Alsea: mejoré la navegación de la app Wow Plus, optimizando la experiencia del usuario en su programa de lealtad para incrementar la retención de clientes.",
-            "Proyecto Sport City: diseñé una solución de suscripción digital que permitió a usuarios acceder a entrenamientos, dietas y coaching personalizado durante la pandemia, ampliando el alcance del servicio.",
-            "Proyecto Palace Resorts: detecté y solucioné problemas de trazabilidad en procesos de adquisición y cierre de contratos para beneficios corporativos, implementando un nuevo flujo que involucró a 3 departamentos, reduciendo tiempos de cierre un 40% y mejorando la eficiencia operativa."
+            "Diseñé experiencias digitales end-to-end para Alsea, Sport City y Palace Resorts — de la investigación de usuarios a prototipos de alta fidelidad.",
+            "Rediseñé el flujo de contratación de Palace Resorts, reduciendo un 40% el tiempo de cierre."
           ],
           "company": "Shark Think"
         }
