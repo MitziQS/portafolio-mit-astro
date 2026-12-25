@@ -390,16 +390,6 @@
   counter-reset: step;
 }
 
-.step--main,
-.step-continuation {
-  display: grid;
-  gap: 40px 56px;
-
-  @media (width >= 900px) {
-    grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
-  }
-}
-
 .step--main {
   margin-top: 160px;
   counter-increment: step;
@@ -407,30 +397,20 @@
 
 .step-continuation {
   margin-top: var(--space-6);
-
-  & > .step__body {
-    @media (width >= 900px) {
-      grid-column: 2;
-    }
-  }
 }
 
+/* Número y nombre de la sección, arriba de su contenido */
 .step__aside {
-  display: grid;
-  align-content: start;
-  gap: 12px;
-
-  @media (width >= 900px) {
-    position: sticky;
-    top: 120px;
-    align-self: start;
-  }
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 32px;
 
   &::before {
     content: counter(step, decimal-leading-zero);
     font-family: var(--font-serif);
     font-style: italic;
-    font-size: 56px;
+    font-size: 40px;
     line-height: 1;
     color: var(--case-ink);
   }
@@ -446,25 +426,27 @@
   }
 }
 
-/* Barra de progreso vertical; --p la calcula el script */
-.step__progress {
-  position: relative;
-  width: 2px;
-  height: 140px;
-  margin-top: 8px;
-  background-color: var(--border-color);
-  border-radius: 2px;
-  overflow: hidden;
+/* Índice a la izquierda y contenido a la derecha; en angosto, el índice es una barra fija */
+html:has(.case-layout) {
+  scroll-padding-top: calc(var(--case-header-h) + 96px);
 
-  @media (width < 900px) {
-    display: none;
+  @media (width >= 1024px) {
+    scroll-padding-top: calc(var(--case-header-h) + 48px);
   }
+}
 
-  & span {
-    position: absolute;
-    inset: 0 0 auto;
-    height: calc(var(--p, 0) * 100%);
-    background-color: var(--case-ink);
+.case-layout {
+  @media (width >= 1024px) {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 48px;
+    align-items: start;
+  }
+}
+
+.case-page {
+  @media (width < 1024px) {
+    padding-top: 56px;
   }
 }
 
@@ -995,11 +977,6 @@
     margin: -36px 0 0 -36px;
     background-color: rgba(227, 155, 45, 0.08);
   }
-}
-
-/* ===== Anclas ===== */
-.case-page [id] {
-  scroll-margin-top: 96px;
 }
 
 @keyframes bob {

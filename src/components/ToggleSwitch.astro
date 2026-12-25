@@ -12,6 +12,16 @@ import { Icon } from 'astro-icon/components'
   </span>
 </label>
 
+<!-- Coloca el switch en su posición antes de que cargue el resto, sin parpadeo -->
+<script is:inline>
+  document.querySelectorAll('.toggle-thumb').forEach((thumb) => {
+    thumb.classList.toggle(
+      'active',
+      localStorage.getItem('dark-theme') === 'true'
+    )
+  })
+</script>
+
 <style>
   /* Zona táctil de 64×44 con el track de 56×30 centrado */
   label {
@@ -82,3 +92,76 @@ import { Icon } from 'astro-icon/components'
     }
   }
 </style>
+
+<script>
+  const toggleSwitchs = document.querySelectorAll('.toggle')
+  const toggleThumbs = document.querySelectorAll('.toggle-thumb')
+
+  // Establecemos una variable global
+  let darkModeState = false
+
+  // Detectamos si el usuario tiene habilitado el modo oscuro
+  const getScheme = window.matchMedia('(prefers-color-scheme: dark)')
+
+  function toggleDarkMode(state: boolean) {
+    document.documentElement.classList.toggle('light', state)
+    toggleThumbs.forEach((thumb) => {
+      thumb.classList.toggle('active', state)
+      thumb
+        .closest('label')
+        ?.setAttribute(
+          'aria-label',
+          state ? 'Cambiar a modo oscuro' : 'Cambiar a modo claro'
+        )
+    })
+
+    // Establecemos el valor de la variable global
+    // con el valor del parámetro state
+    darkModeState = state
+  }
+
+  // Creamos una nueva función para almacenar el valor en localStorage
+  function setSchemeState(state: boolean) {
+    localStorage.setItem('dark-theme', String(state))
+  }
+
+  // toggleDarkMode(getScheme.matches)
+  // Reemplazamos el valor obtenido por la variable getScheme
+  // por el valor que esté guardado en localStorage, para que
+  // al cargar la página verifique el valor almacenado en
+  // localStorage
+  toggleDarkMode(localStorage.getItem('dark-theme') === 'true')
+
+  // Escuchamos los cambios en las configuración del
+  // del sistema operativo para alternar de tema
+  getScheme.addEventListener('change', () => {
+    // Negamos el valor guardado dentro de la función toggleDarkMode
+    // a la variable global darkModeState y se lo asignamos así misma
+    darkModeState = !darkModeState
+
+    // document.documentElement.classList.toggle('light')
+    // Llamamos a la funciones toggleDarkMode para alternar el tema
+    // y setSchemeState para guardar el valor en localStorage
+    toggleDarkMode(darkModeState)
+    setSchemeState(darkModeState)
+  })
+
+  toggleSwitchs.forEach((toggle) => {
+    toggle.addEventListener('change', () => {
+      darkModeState = !darkModeState
+
+      toggleDarkMode(darkModeState)
+      setSchemeState(darkModeState)
+    })
+  })
+
+  window.addEventListener('keydown', (e) => {
+    // Detectamos si las teclas Alt, Shift y D están presionadas
+    if (e.altKey === true && e.shiftKey === true && e.key === 'D') {
+      darkModeState = !darkModeState
+
+      toggleDarkMode(darkModeState)
+      setSchemeState(darkModeState)
+    }
+  })
+</script>

@@ -1,7 +1,6 @@
 /**
  * Interacciones de las páginas de caso de estudio:
- * aparición al hacer scroll, barra de progreso de cada sección,
- * conteo de KPIs, destello de color y cursor propio.
+ * aparición al hacer scroll, conteo de KPIs, destello de color y cursor propio.
  */
 
 // Cambia a false para apagar el cursor propio
@@ -23,7 +22,6 @@ const REVEAL_SELECTORS = [
   '.summary__title',
   '.summary-card',
   '.kpi',
-  '.step__aside',
   '.step__body > *',
   '.content-block > *',
   '.grid-3 > .card',
@@ -141,8 +139,7 @@ function countUp(kpi: HTMLElement): void {
   requestAnimationFrame(frame)
 }
 
-/* ===== Progreso de cada sección y destello de color ===== */
-const steps = Array.from(document.querySelectorAll<HTMLElement>('.step--main'))
+/* ===== Destello de color ===== */
 const sections = Array.from(
   document.querySelectorAll<HTMLElement>('[data-sec]')
 )
@@ -160,12 +157,6 @@ let ticking = false
 const update = (): void => {
   ticking = false
   const vh = window.innerHeight
-
-  steps.forEach((step) => {
-    const rect = step.getBoundingClientRect()
-    const p = (vh * 0.35 - rect.top) / Math.max(rect.height - vh * 0.3, 1)
-    step.style.setProperty('--p', String(Math.min(Math.max(p, 0), 1)))
-  })
 
   if (glow !== null) {
     const current = sections.find((section) => {

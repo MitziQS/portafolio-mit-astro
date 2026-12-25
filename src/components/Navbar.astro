@@ -3,15 +3,7 @@ import { Icon } from 'astro-icon/components'
 import { t } from 'i18n:astro'
 import ToggleSwitch from '@components/ToggleSwitch.astro'
 
-interface Props {
-  items?: { label: string; href: string }[]
-  // En los casos: enlace de regreso a la izquierda e índice a la derecha
-  caseNav?: { back: { label: string; href: string }; index: string }
-}
-
-const { items, caseNav } = Astro.props as Props
-
-const defaultLinks = t('navbar', { returnObjects: true }) as {
+const links = t('navbar', { returnObjects: true }) as {
   label: string
   href: string
 }[]
@@ -22,29 +14,13 @@ const topbar = t('topbar', { returnObjects: true }) as {
   time_zone: string
   language: string
 }
-
-// Usa items del Layout; si no hay, usa default
-const links: { label: string; href: string }[] = items ?? defaultLinks
-
-// Con más de 6 opciones el menú necesita más ancho antes de mostrarse completo.
-// En los casos el menú siempre se ve completo en escritorio (si no cabe, baja a otra línea).
-const compact = caseNav === undefined && links.length > 6
-const crowded = caseNav !== undefined && links.length > 6
 ---
 
-<header class:list={['topbar', { compact, crowded, 'topbar--case': caseNav }]}>
-  {
-    caseNav ? (
-      <a class="pill brand glass" href={caseNav.back.href}>
-        {caseNav.back.label}
-      </a>
-    ) : (
-      <a class="pill brand glass" href="/" aria-label="Inicio">
-        {topbar.first_name}
-        <em class="serif-accent">{topbar.last_name}</em>
-      </a>
-    )
-  }
+<header class="topbar">
+  <a class="pill brand glass" href="/" aria-label="Inicio">
+    {topbar.first_name}
+    <em class="serif-accent">{topbar.last_name}</em>
+  </a>
 
   <nav id="menu" aria-label="Principal">
     <ul class="glass">
@@ -63,23 +39,13 @@ const crowded = caseNav !== undefined && links.length > 6
     </ul>
   </nav>
 
-  {
-    caseNav ? (
-      <p class="pill meta glass" aria-label={`Caso ${caseNav.index}`}>
-        {caseNav.index}
-      </p>
-    ) : (
-      <p class="pill meta glass">
-        <span>{topbar.city}</span>
-        <span aria-hidden="true">·</span>
-        <time id="local-time" data-time-zone={topbar.time_zone}>
-          --:--
-        </time>
-        <span aria-hidden="true">·</span>
-        <span lang="es">{topbar.language}</span>
-      </p>
-    )
-  }
+  <p class="pill meta glass">
+    <span>{topbar.city}</span>
+    <span aria-hidden="true">·</span>
+    <time id="local-time" data-time-zone={topbar.time_zone}> --:-- </time>
+    <span aria-hidden="true">·</span>
+    <span lang="es">{topbar.language}</span>
+  </p>
 
   <button id="menu-button" class="glass" aria-label="Abrir menú">
     <Icon name="menu" size={28} />
@@ -97,15 +63,6 @@ const crowded = caseNav !== undefined && links.length > 6
     <Icon name="close" size={28} />
   </button>
 </dialog>
-
-<!-- Este script se ejecuta cuando se carga la página y pueda aplicar el estilo correspondiente a .toggle-thumb -->
-<script is:inline>
-  if (localStorage.getItem('dark-theme') === 'true') {
-    document.querySelector('.toggle-thumb').classList.add('active')
-  } else {
-    document.querySelector('.toggle-thumb').classList.remove('active')
-  }
-</script>
 
 <style>
   .topbar {
@@ -167,9 +124,9 @@ const crowded = caseNav !== undefined && links.length > 6
     }
   }
 
-  /* Home: el menú central con el mismo alto que las píldoras laterales */
+  /* El menú central con el mismo alto que las píldoras laterales */
   @media (width >= 1024px) {
-    .topbar:not(.topbar--case) {
+    .topbar {
       align-items: stretch;
 
       & nav#menu ul {
@@ -258,78 +215,6 @@ const crowded = caseNav !== undefined && links.length > 6
       &:hover {
         color: var(--accent-color);
       }
-    }
-  }
-
-  /* Con muchas secciones el menú completo solo cabe en pantallas anchas */
-  @media (1024px <= width < 1440px) {
-    .topbar.compact {
-      display: flex;
-
-      & nav#menu ul,
-      & .meta {
-        display: none;
-      }
-
-      & #menu-button {
-        display: inline-grid;
-      }
-    }
-  }
-
-  @media (width >= 1440px) {
-    .topbar.compact .meta {
-      display: none;
-    }
-  }
-
-  /* Navbar de los casos: medidas del diseño de referencia */
-  .topbar--case {
-    letter-spacing: normal;
-    line-height: normal;
-
-    /* Como en la referencia: tres piezas repartidas con space-between */
-    @media (width >= 1024px) {
-      display: flex;
-    }
-
-    & nav#menu {
-      min-width: 0;
-    }
-
-    & .brand {
-      padding: 13px 20px;
-      font-size: 15px;
-      font-weight: var(--w-regular);
-      letter-spacing: normal;
-    }
-
-    & .meta {
-      padding: 13px 18px;
-      font-size: 13px;
-      color: var(--text-muted-color);
-    }
-
-    /* 20px a cada lado del puntito de 3px, como en la referencia */
-    & nav#menu ul {
-      --gap: 43px;
-
-      flex-wrap: wrap;
-      justify-content: center;
-      row-gap: 6px;
-      padding: 10px 12px 10px 26px;
-      font-size: 14px;
-      line-height: normal;
-    }
-
-    /* Con muchas secciones no cabe el índice: se oculta para que el menú quepa en una línea */
-    &.crowded .meta {
-      display: none;
-    }
-
-    & nav#menu li:last-child {
-      display: flex;
-      margin-left: -23px;
     }
   }
 
@@ -514,79 +399,6 @@ const crowded = caseNav !== undefined && links.length > 6
   window.addEventListener('scroll', () => {
     if (window.scrollY === 0) {
       handleActiveLink(null) // Activar #top cuando el scroll está en el tope
-    }
-  })
-</script>
-
-<script>
-  const toggleSwitchs = document.querySelectorAll('.toggle')
-  const toggleThumbs = document.querySelectorAll('.toggle-thumb')
-
-  // Establecemos una variable global
-  let darkModeState = false
-
-  // Detectamos si el usuario tiene habilitado el modo oscuro
-  const getScheme = window.matchMedia('(prefers-color-scheme: dark)')
-
-  function toggleDarkMode(state: boolean) {
-    document.documentElement.classList.toggle('light', state)
-    toggleThumbs.forEach((thumb) => {
-      thumb.classList.toggle('active', state)
-      thumb
-        .closest('label')
-        ?.setAttribute(
-          'aria-label',
-          state ? 'Cambiar a modo oscuro' : 'Cambiar a modo claro'
-        )
-    })
-
-    // Establecemos el valor de la variable global
-    // con el valor del parámetro state
-    darkModeState = state
-  }
-
-  // Creamos una nueva función para almacenar el valor en localStorage
-  function setSchemeState(state: boolean) {
-    localStorage.setItem('dark-theme', String(state))
-  }
-
-  // toggleDarkMode(getScheme.matches)
-  // Reemplazamos el valor obtenido por la variable getScheme
-  // por el valor que esté guardado en localStorage, para que
-  // al cargar la página verifique el valor almacenado en
-  // localStorage
-  toggleDarkMode(localStorage.getItem('dark-theme') === 'true')
-
-  // Escuchamos los cambios en las configuración del
-  // del sistema operativo para alternar de tema
-  getScheme.addEventListener('change', () => {
-    // Negamos el valor guardado dentro de la función toggleDarkMode
-    // a la variable global darkModeState y se lo asignamos así misma
-    darkModeState = !darkModeState
-
-    // document.documentElement.classList.toggle('light')
-    // Llamamos a la funciones toggleDarkMode para alternar el tema
-    // y setSchemeState para guardar el valor en localStorage
-    toggleDarkMode(darkModeState)
-    setSchemeState(darkModeState)
-  })
-
-  toggleSwitchs.forEach((toggle) => {
-    toggle.addEventListener('change', () => {
-      darkModeState = !darkModeState
-
-      toggleDarkMode(darkModeState)
-      setSchemeState(darkModeState)
-    })
-  })
-
-  window.addEventListener('keydown', (e) => {
-    // Detectamos si las teclas Alt, Shift y D están presionadas
-    if (e.altKey === true && e.shiftKey === true && e.key === 'D') {
-      darkModeState = !darkModeState
-
-      toggleDarkMode(darkModeState)
-      setSchemeState(darkModeState)
     }
   })
 </script>

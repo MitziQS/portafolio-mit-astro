@@ -61,6 +61,7 @@ html {
   --status-glow-color: rgba(34, 197, 94, 0.7);
 
   --content-width: 1280px;
+  --case-header-h: 64px;
   --mobile-inline-padding: 22px;
   --section-space: clamp(4rem, 8vw, 6rem);
 

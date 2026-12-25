@@ -2,6 +2,7 @@
 import I18NHead from '@astrolicious/i18n/components/I18nHead.astro'
 import inter from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2'
 import { getHtmlAttrs } from 'i18n:astro'
+import CaseHeader from '@components/CaseHeader.astro'
 import Favicons from '@components/Favicons.astro'
 import Footer from '@components/Footer.astro'
 import Greca from '@components/Greca.astro'
@@ -18,15 +19,15 @@ interface Options {
   title: string
   description: string
   metaRobots?: string
-  navItems?: { label: string; href: string }[]
-  caseNav?: { back: { label: string; href: string }; index: string }
+  // En los casos: header propio con el enlace al siguiente caso
+  caseHeader?: { next: string }
 }
 interface Props {
   options: Options
 }
 
 const { options } = Astro.props as Props
-const { title, description, metaRobots, navItems, caseNav } = options
+const { title, description, metaRobots, caseHeader } = options
 ---
 
 <!doctype html>
@@ -110,7 +111,7 @@ const { title, description, metaRobots, navItems, caseNav } = options
 
   <body>
     <Greca />
-    <Navbar items={navItems} caseNav={caseNav} />
+    {caseHeader ? <CaseHeader next={caseHeader.next} /> : <Navbar />}
     <slot />
     <Footer />
     <Social />
