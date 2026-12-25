@@ -25,7 +25,7 @@ cards:
       <p>Jüsto era un súper 100% en línea. La métrica de mi equipo era agregar productos desde la home.</p>
   - label: 'El hábito'
     text: |
-      <p>70% de los usuarios recurrentes repetía sus compras. Solo 20% usaba "¿Lo de siempre?".</p>
+      <p>70% de los usuarios recurrentes repetía sus compras en 90 días. Solo 20% usaba "¿Lo de siempre?".</p>
   - label: 'Mi rol'
     text: |
       <p>Product Designer, de mayo a diciembre de 2024. Decidí con mi PM; trabajé con Data, Back y desarrollo, y con dos diseñadores más en la V2.</p>
@@ -165,9 +165,11 @@ sections:
   </article>
 </div>
 
+<p>Los productos agotados no se ocultan: pasan hasta abajo de su departamento, con la opción de elegir un sustituto.</p>
+
 <div class="case-data">
   <p class="case-label">Quedó fuera</p>
-  <p>Cómo sale un producto de la lista y qué mostrar cuando un favorito está agotado. Exploramos opciones, pero eran mucho esfuerzo para un MVP.</p>
+  <p>Cómo sale un producto de la lista. Exploramos opciones, pero eran mucho esfuerzo para un MVP.</p>
 </div>
 
 <figure class="media">
@@ -186,7 +188,7 @@ sections:
     <span class="case-steps__n">1</span>
     <div>
       <h4>Subirla en la home</h4>
-      <p>Los clics pasaron de 13% a 23.7%. A cambio, los departamentos bajaron un lugar.</p>
+      <p>Los clics pasaron de 13% a 23.7%. A cambio, los departamentos bajaron un lugar y su uso cayó 1.1 puntos.</p>
     </div>
   </li>
   <li>
@@ -228,7 +230,7 @@ sections:
   <div class="case-bar" style="--value: 69.1%"><span>Buscador</span><strong>69.1%</strong></div>
   <div class="case-bar case-bar--main" style="--value: 39.6%"><span>Nuestra sección</span><strong>39.6%</strong></div>
   <div class="case-bar" style="--value: 36.6%"><span>Departamentos</span><strong>36.6%</strong></div>
-  <figcaption>Una persona podía usar varios caminos, por eso no suman 100%. 19.18 mil usuarios que agregaron algo en 7 días, México, 2024.</figcaption>
+  <figcaption>Una persona podía usar varios caminos, por eso no suman 100%. 19.18 mil usuarios que agregaron algo en 7 días, México, noviembre de 2024.</figcaption>
 </figure>
 
 <p>No era solo que no nos vieran. 4 de las 7 personas entrevistadas buscaban directo lo que necesitaban, incluso una que usaba nuestra sección seguido.</p>
@@ -241,7 +243,22 @@ sections:
   </figure>
 </div>
 
-<p>No era un caso aislado. En la definición ya habíamos visto que la gente no solo tiene marcas favoritas: también evalúa precios y ofertas.</p>
+<p>No era un caso aislado. En la definición ya habíamos visto que la gente no solo tiene marcas favoritas: también evalúa precios y ofertas. La encuesta y los datos lo confirmaron.</p>
+
+<div class="kpi-grid" aria-label="Señales de comparación">
+  <div class="kpi">
+    <div class="kpi__value">58%</div>
+    <div class="kpi__label">de 140 usuarios recurrentes encuestados compara precio o presentación antes de agregar.</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi__value">54%</div>
+    <div class="kpi__label">de las búsquedas terminó con dos o más productos vistos antes de elegir.</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi__value">62%</div>
+    <div class="kpi__label">de quienes usaron el buscador agregó un producto que ya había comprado.</div>
+  </div>
+</div>
 
 <div class="case-insight">
   <p class="case-label">Lo que entendimos después</p>
@@ -254,11 +271,16 @@ sections:
 
 <h3 class="case-finding">Cuando la subimos, más gente la usó</h3>
 
-<div class="kpi-grid kpi-grid--two" aria-label="Resultados">
+<div class="kpi-grid" aria-label="Resultados">
   <div class="kpi">
     <div class="kpi__label">Clics en la sección</div>
     <div class="kpi__value kpi__value--text">13% → 23.7%</div>
-    <div class="kpi__label">después de subirla el 24 de octubre de 2024.</div>
+    <div class="kpi__label">después de subirla el 24 de octubre de 2024, 14 días antes contra 14 después.</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi__label">Prueba A/B</div>
+    <div class="kpi__value kpi__value--text">+3.2 pts</div>
+    <div class="kpi__label">de usuarios recurrentes que agregan un producto, al ordenar por frecuencia en vez de por fecha, con 95% de confianza.</div>
   </div>
   <div class="kpi">
     <div class="kpi__label">Agregar desde la home</div>
@@ -272,7 +294,7 @@ sections:
   <p>El equipo atribuyó la mejora de la home a dos cosas: la personalización y esta sección.</p>
 </div>
 
-<p><strong>Qué faltó.</strong> No medimos si la gente hacía su súper más rápido, aunque el nombre prometía 15 minutos. Tampoco tengo una comparación confiable con la versión por fechas. Y las entrevistas fueron pocas: 7 personas, dos de ellas de Jüsto.</p>
+<p><strong>Qué faltó.</strong> No medimos si la gente hacía su súper más rápido, aunque el nombre prometía 15 minutos. La prueba A/B comparó ordenar por fecha contra ordenar por frecuencia, no el filtro por departamento. Y las entrevistas fueron pocas: 7 personas, dos de ellas de Jüsto.</p>
 
 <!-- seccion: reflexion -->
 
