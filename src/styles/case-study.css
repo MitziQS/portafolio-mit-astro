@@ -48,7 +48,12 @@
   display: grid;
   justify-items: start;
   gap: 28px;
-  padding-top: clamp(3rem, 8vw, 6rem);
+  /* 56px en pantallas bajas; en altas recupera el aire completo */
+  padding-top: 3.5rem;
+
+  @media (width >= 768px) {
+    padding-top: clamp(3.5rem, 25svh - 7.1rem, 6rem);
+  }
 }
 
 .case-eyebrow {
@@ -115,40 +120,27 @@
   }
 }
 
-.scroll-cue {
-  justify-self: center;
-  margin-top: 4px;
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--border-color);
-  border-radius: 50%;
-  transition: var(--transition-border);
-
-  & span {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background-color: var(--text-color);
-    animation: bob 2.2s ease-in-out infinite;
-  }
-
-  &:hover,
-  &:focus-visible {
-    border-color: var(--accent-color);
-  }
-}
-
 .case-meta {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 32px;
   width: 100%;
-  margin: 0;
+  /* Con los 28px de gap del hero da el espacio entre la descripción y la línea */
+  margin: 28px 0 0;
   padding-block: 28px;
   border-block: 1px solid var(--border-color);
   transition: var(--transition-border);
+
+  @media (width >= 768px) {
+    margin-top: calc(clamp(3.5rem, 25svh - 7.1rem, 6.875rem) - 28px);
+  }
+
+  /* Con «Proceso», su columna es más ancha para que quepa en 2 renglones */
+  @media (width >= 1024px) {
+    &:has(> div:nth-child(4)) {
+      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.5fr);
+    }
+  }
 
   & div {
     display: grid;
@@ -181,7 +173,7 @@
 }
 
 .case-banner {
-  margin: 64px 0 0;
+  margin: clamp(1.5rem, 25svh - 9rem, 4rem) 0 0;
   border-radius: var(--radius);
   overflow: hidden;
   background-color: var(--case-color);
@@ -979,22 +971,8 @@ html:has(.case-layout) {
   }
 }
 
-@keyframes bob {
-  0%,
-  100% {
-    translate: 0 -6px;
-  }
-  50% {
-    translate: 0 6px;
-  }
-}
-
 /* ===== Movimiento reducido: sin desplazamientos, solo cambios de color ===== */
 @media (prefers-reduced-motion: reduce) {
-  .scroll-cue span {
-    animation: none;
-  }
-
   .summary-card:hover,
   .project-content .card:hover,
   .next-case:hover,

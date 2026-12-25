@@ -159,13 +159,6 @@ const options = {
       </p>
       <h1 class="case-title" set:html={titleHtml} />
       {project.data.summary && <p class="case-intro" set:html={introHtml} />}
-      <a
-        class="scroll-cue"
-        href={cards.length > 0 ? '#resumen' : `#${sections[0]?.id ?? 'top'}`}
-        aria-label="Ir al contenido del caso"
-      >
-        <span aria-hidden="true"></span>
-      </a>
       {
         meta.length > 0 && (
           <dl class="case-meta">

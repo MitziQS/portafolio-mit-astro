@@ -16,7 +16,6 @@ const REVEAL_SELECTORS = [
   '.case-eyebrow',
   '.case-title',
   '.case-intro',
-  '.scroll-cue',
   '.case-meta',
   '.case-banner',
   '.summary__title',
