@@ -1,6 +1,6 @@
 ---
-title: '¿Lo de siempre?'
-titleHighlight: ['siempre?']
+title: 'Recomprar fácil no quita las ganas de comparar'
+titleHighlight: ['comparar']
 date: 2024-05-01
 cover: '/src/images/projects/proyecto-1/proy-1-banner.jpg'
 coverAlt: 'Listado de productos recurrentes'
@@ -8,297 +8,185 @@ company: 'Jüsto.mx'
 role: 'Product Designer'
 status: 'En producción'
 process: 'Datos → hipótesis → principios del MVP → lanzamiento → ajustes'
-summary: 'Cómo transformé un historial de compras que casi nadie usaba en una forma rápida de volver a comprar lo de siempre: por departamento y frecuencia, no por fecha. Pasó de usarlo el 27% al 44% de los usuarios recurrentes.'
-summaryHighlight: ['por departamento y frecuencia, no por fecha']
-tags: ['Producto', 'Recompra', 'App y Web', 'MVP + iteración']
+processLabel: 'Scope'
+summary: 'La mayoría de los clientes recurrentes repetía su súper, pero pocos usaban la sección hecha para eso. La rediseñamos, la subimos de lugar y entendimos por qué la gente seguía yéndose al buscador.'
+summaryHighlight: ['por qué la gente seguía yéndose al buscador']
+tags: ['¿Lo de siempre?', 'Recompra', 'App y Web']
 
-# Tarjeta de la home
 card:
   order: 1
   image: '/src/images/projects/proyecto-1/proyecto-1.jpg'
-  summary: 'Cómo transformé un historial de compras que casi nadie usaba en una forma rápida de volver a comprar lo de siempre: por departamento y frecuencia, no por fecha. Pasó de usarlo el 27% al 44% de los usuarios recurrentes.'
+  summary: 'Rediseñamos la sección para volver a comprar lo de siempre, la subimos de lugar y entendimos por qué la gente seguía yéndose al buscador.'
   techs: ['Figma', 'illustrator']
 
-# Tarjetas de arriba: show prende o apaga; place es opcional (side o full)
 cards:
-  - show: true
-    label: 'El punto de partida'
+  - label: 'El negocio'
     text: |
-      <p>El 70% de los usuarios recurrentes repetían sus compras, pero solo el 20% usaba el componente.</p>
-      <p>Objetivo: mejorar la usabilidad, aumentar Home Add to Cart y facilitar que los usuarios recurrentes hagan su súper más rápido.</p>
-  - show: true
-    label: 'Mi rol'
+      <p>Jüsto era un súper 100% en línea. La métrica de mi equipo era agregar productos desde la home.</p>
+  - label: 'El hábito'
     text: |
-      <p>Product Designer · 2024 · may–dic</p>
-      <p>Tribu Usuarios (Growth), con PM, Data, Back y desarrollo; V2 con dos diseñadores más.</p>
-      <p>Lideré el replanteamiento de la funcionalidad: definí hipótesis, prioricé un MVP y decidí qué optimizar y qué postergar.</p>
-  - show: true
-    label: 'El producto'
+      <p>70% de los usuarios recurrentes repetía sus compras. Solo 20% usaba "¿Lo de siempre?".</p>
+  - label: 'Mi rol'
     text: |
-      <p>"Lo de siempre" es la funcionalidad que permite a usuarios recurrentes completar su compra semanal de manera más rápida, en la app y la web de Jüsto.</p>
-  - show: true
-    label: 'Resultados'
+      <p>Product Designer, de mayo a diciembre de 2024. Decidí con mi PM; trabajé con Data, Back y desarrollo, y con dos diseñadores más en la V2.</p>
+  - label: 'Resultados'
     place: full
     text: |
-      <div class="kpi-grid" aria-label="Resultados clave">
-        <div class="kpi">
-          <div class="kpi__label">Estado</div>
-          <div class="kpi__value kpi__value--text">En producción</div>
-          <div class="kpi__label">Salió como "Haz tu súper en 15 min" (v1 en agosto 2024, ajustes hasta diciembre).</div>
-        </div>
+      <div class="kpi-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr))" aria-label="Resultados clave">
         <div class="kpi">
           <div class="kpi__label">Métrica destacada</div>
-          <div class="kpi__value">27% → 44%</div>
-          <div class="kpi__label">de los usuarios recurrentes la usan. +17 puntos.</div>
+          <div class="kpi__value kpi__value--text">13% → 23.7%</div>
+          <div class="kpi__label">de clics en la sección, después de subirla en la home.</div>
         </div>
         <div class="kpi">
           <div class="kpi__label">Impacto en negocio</div>
-          <div class="kpi__value kpi__value--text">Home A2C</div>
-          <div class="kpi__label">Uno de los dos factores del crecimiento del KR (MX al 163% de la meta en nov 2024).</div>
+          <div class="kpi__value kpi__value--text">10.9%</div>
+          <div class="kpi__label">de los usuarios agregó productos desde la home (meta: 7%). La sección fue uno de los dos factores. México, noviembre de 2024.</div>
         </div>
       </div>
 
-# Secciones de la plantilla: show prende o apaga; title y label son opcionales
 sections:
   problema:
-    show: true
     title: 'El reto'
     label: 'Reto'
   objetivos:
-    show: true
     title: 'Research'
     label: 'Research'
-  hallazgos:
-    show: true
-    title: 'Síntesis'
-    label: 'Síntesis'
   proceso:
-    show: true
     title: 'Principios y alcance del MVP'
     label: 'MVP'
-  liderazgo:
-    show: true
-    title: 'Arquitectura de información'
-    label: 'Arquitectura'
   solucion:
-    show: true
-    title: 'Solución'
-    label: 'Solución'
-  resultado:
-    show: true
     title: 'Validación e iteración'
     label: 'Validación'
+  resultado:
+    title: 'Lo más difícil'
+    label: 'Lo más difícil'
   impacto:
-    show: true
-    title: 'Post-lanzamiento'
-    label: 'Impacto'
+    title: 'Resultado'
+    label: 'Resultado'
   reflexion:
-    show: true
     title: 'Cierre'
     label: 'Cierre'
 ---
 
 <!-- seccion: problema -->
 
-<div class="case-quote-block">
-  <p class="case-label">El problema</p>
-  <p class="case-question">"El usuario no tiene un espacio donde pueda navegar y encontrar con facilidad sus básicos del súper."</p>
-  <p>Siempre tenía que volver a buscar sus productos o explorar un pequeño componente en la home, entre sus fechas de compras anteriores.</p>
-</div>
+<h3 class="case-finding">Ya sabían qué comprar; les pedíamos acordarse de cuándo</h3>
 
-<p>Replantear su valor estratégico para que realmente representara el hábito natural de recompra, redujera el esfuerzo cognitivo y acelerara la toma de decisión.</p>
+<p>Para encontrar la leche tenías que saber en qué pedido la compraste: "Último pedido", "sábado 11", "jueves 02". Era un historial, no tu súper.</p>
+
+<p>Mi hipótesis fue que navegar por fechas era el problema. Si ordenábamos los productos de otra forma, más gente los agregaría sin buscarlos uno por uno.</p>
+
+<figure class="media">
+  <img src="/imagenes/project1/Problema.png" alt="Sección anterior en app y web, con pestañas por fecha de compra" />
+  <figcaption>Las pestañas eran fechas: había que recordar el pedido para encontrar el producto.</figcaption>
+</figure>
 
 <!-- seccion: objetivos -->
 
+<h3 class="case-finding">La recompra pasaba en toda la app, no solo en nuestra sección</h3>
+
 <div class="grid-3">
   <article class="card">
-    <h3>Encuesta</h3>
-    <p>Recurrentes con una compra en la última semana, separados entre quienes usaban la funcionalidad y quienes no.</p>
+    <h4>Encuesta</h4>
+    <h3>Ya tenían en mente qué comprar</h3>
+    <p>Pregunté a usuarios recurrentes, a quienes usaban la sección y a quienes no. Les costaba navegarla y preferían ir directo al buscador.</p>
   </article>
   <article class="card">
-    <h3>Benchmark</h3>
-    <p>Walmart, Gopuff, PedidosYa e Instacart: mejores prácticas de recompra.</p>
+    <h4>Benchmark</h4>
+    <h3>Recomprar tenía su propio espacio</h3>
+    <p>Lo vimos en Walmart, Gopuff e Instacart. Filtrar por frecuencia, en cambio, no era común.</p>
   </article>
   <article class="card">
-    <h3>Workshop</h3>
-    <p>Con otros diseñadores, para revisar el journey y encontrar otros momentos de recompra.</p>
+    <h4>Workshop</h4>
+    <h3>Había más momentos de recompra</h3>
+    <p>Con otros diseñadores revisé el journey: también pasaba en el buscador, las categorías y el carrito.</p>
   </article>
-</div>
-
-<figure class="media">
-  <img src="/imagenes/project1/Analisis-competitivo.png" alt="Benchmark de recompra en Walmart, Gopuff, Weee!, PedidosYa, Rappi e Instacart" />
-</figure>
-
-<div class="case-data">
-  <p class="case-label">Datos</p>
-  <p>70% de los recurrentes repite compras · 20% usa el componente · "Agregar todo" lo usa el 0.2% de las sesiones en web.</p>
-</div>
-
-<div class="case-voices">
-  <figure class="case-voice">
-    <p class="case-label">Voces</p>
-    <p class="case-voice__quote">"Normalmente agrego directamente lo que necesito."</p>
-    <figcaption>Usuario recurrente</figcaption>
-  </figure>
-  <figure class="case-voice">
-    <p class="case-label">Voces</p>
-    <p class="case-voice__quote">"Casi siempre busco directo, pero a veces me meto por departamento para ver si no se me olvida nada."</p>
-    <figcaption>Usuario recurrente</figcaption>
-  </figure>
 </div>
 
 <figure class="media">
   <img src="/imagenes/project1/Proyecto1-Paso3.png" alt="Momentos de recompra en el journey: buscador, categorías y carrito" />
+  <figcaption>Una idea del workshop: mostrar primero en el buscador la leche que siempre compras.</figcaption>
 </figure>
-
-<!-- seccion: hallazgos -->
 
 <div class="case-insight">
   <p class="case-label">Insight principal</p>
   <p>El problema no estaba en la intención de recompra, sino en cómo el sistema acompañaba ese comportamiento.</p>
 </div>
 
-<div class="grid-3">
-  <article class="card">
-    <h3>No la veían</h3>
-    <p>Muchos usuarios no sabían que existía.</p>
-  </article>
-  <article class="card">
-    <h3>El orden por fecha no servía</h3>
-    <p>Era un historial de todo lo comprado alguna vez.</p>
-  </article>
-  <article class="card">
-    <h3>Ya saben qué comprar</h3>
-    <p>Prefieren ir directo al buscador.</p>
-  </article>
-  <article class="card">
-    <h3>App y web, distintas</h3>
-    <p>La visibilidad y el comportamiento cambiaban.</p>
-  </article>
-  <article class="card">
-    <h3>Agotados</h3>
-    <p>Productos agotados sin alternativas sugeridas.</p>
-  </article>
-</div>
-
-<figure class="media">
-  <img src="/imagenes/project1/Definicion.png" alt="Jobs to be done, pains y joins de la recompra" />
-</figure>
-
 <!-- seccion: proceso -->
 
-<div class="grid-2">
-  <article class="card">
-    <h4>Hipótesis</h4>
-    <p>Si en lugar de ordenar por fecha de compra organizamos los productos por departamento, mejoramos la navegación y facilitamos la recompra.</p>
-  </article>
-  <article class="card">
-    <h4>Hipótesis</h4>
-    <p>Si la experiencia de recompra se alineaba mejor con el hábito real del usuario, su adopción aumentaría sin necesidad de incentivos adicionales.</p>
-  </article>
-</div>
+<h3 class="case-finding">Lanzar poco: lo que compras seguido, por departamento</h3>
+
+<p>Estas decisiones las tomé con mi PM. Lanzamos la sección en agosto de 2024 como "Haz tu súper en 15 min", solo para quienes tenían 3 o más compras y al menos una en los últimos 30 días.</p>
 
 <div class="grid-3">
   <article class="card">
+    <h4>Principio</h4>
     <h3>Visibilidad estratégica</h3>
     <p>Un lugar coherente dentro del flujo de compra, sin competir con la búsqueda.</p>
   </article>
   <article class="card">
+    <h4>Principio</h4>
     <h3>Claridad sobre exhaustividad</h3>
     <p>Facilitar decisiones rápidas antes que mostrar todo el historial.</p>
   </article>
   <article class="card">
+    <h4>Principio</h4>
     <h3>Escalabilidad</h3>
     <p>Funcionar en app y web, y permitir iteraciones basadas en datos.</p>
   </article>
 </div>
 
-<div class="grid-3">
+<div class="grid-2">
   <article class="card">
-    <h4>Decisión</h4>
+    <h4>Decisión 1</h4>
+    <h3>Ordenar por departamento, no por fecha</h3>
+    <p><strong>Por qué:</strong> era la misma lógica del resto del sitio y seguía la forma en que la gente ya se movía en él.</p>
+    <p><strong>Qué sacrificamos:</strong> el acceso directo al último pedido.</p>
+  </article>
+  <article class="card">
+    <h4>Decisión 2</h4>
     <h3>Solo lo que compras seguido</h3>
-    <p>Solo productos comprados 3 o más veces: deja de ser un historial.</p>
+    <p><strong>Por qué:</strong> con productos comprados 3 o más veces, deja de ser un historial.</p>
+    <p><strong>Qué sacrificamos:</strong> si descubrías algo nuevo y te gustaba, tenías que volver a buscarlo.</p>
   </article>
   <article class="card">
-    <h4>Decisión</h4>
-    <h3>Sin "agregar todo"</h3>
-    <p>En web solo lo usaba el 0.2% de las sesiones.</p>
+    <h4>Decisión 3</h4>
+    <h3>Sin botón de "agregar todo"</h3>
+    <p><strong>Por qué:</strong> en web ya existía y solo se usaba en 0.2% de las sesiones.</p>
+    <p><strong>Qué sacrificamos:</strong> el camino más corto para quien sí repite todo su súper.</p>
   </article>
   <article class="card">
-    <h3>Cómo se mediría el éxito</h3>
-    <p>Adopción y uso entre usuarios recurrentes.</p>
-  </article>
-  <article class="card">
-    <h4>Decisión</h4>
-    <h3>Sin filtros por frecuencia en v1</h3>
-    <p>No era práctica común en el benchmark y costaba mucho en desarrollo y data. Sí se incluyó el modelo de data.</p>
-  </article>
-  <article class="card">
-    <h4>Decisión</h4>
-    <h3>Solo para Retention</h3>
-    <p>3+ compras y al menos una en los últimos 30 días. En Activation todavía no hay hábito que mostrar.</p>
-  </article>
-  <article class="card">
-    <h4>Postergado</h4>
-    <h3>Quedó fuera</h3>
-    <p>Cómo sale un producto de la lista (3 opciones exploradas) y sustitutos de agotados: mucho esfuerzo para un MVP.</p>
+    <h4>Decisión 4</h4>
+    <h3>Sin filtro por frecuencia en la V1</h3>
+    <p><strong>Por qué:</strong> no era común en el benchmark y pedía mucho trabajo de desarrollo y data.</p>
+    <p><strong>Qué sacrificamos:</strong> precisión. Un usuario lo explicó mejor que nadie: "si compré un kg de azúcar, no voy a volver a comprar azúcar hasta por lo menos dentro de 1 mes".</p>
   </article>
 </div>
 
-<!-- seccion: liderazgo -->
-
-<div class="case-quote-block">
-  <p class="case-label">Principio en una frase</p>
-  <p class="case-question">Ordenar según cómo los usuarios piensan su súper, no según cómo el sistema guardaba sus compras.</p>
-</div>
-
-<div class="case-compare">
-  <figure>
-    <img src="/imagenes/project1/Problema.png" alt="Antes: componente pequeño en la home con el historial por fecha de compra" />
-    <figcaption><strong>Antes</strong> Historial de todo lo comprado alguna vez, ordenado por fecha de compra, en un componente pequeño de la home.</figcaption>
-  </figure>
-  <figure>
-    <img src="/imagenes/project1/Diseno.png" alt="Después: productos por departamento y frecuencia dentro de un bottom sheet" />
-    <figcaption><strong>Después</strong> Productos por departamento y frecuencia de compra, dentro de un bottom sheet.</figcaption>
-  </figure>
-</div>
-
-<!-- seccion: solucion -->
-
-<div class="grid-3">
-  <article class="card">
-    <h3>Jerarquía y agrupación</h3>
-    <p>Por departamento y frecuencia, priorizando claridad sobre volumen.</p>
-  </article>
-  <article class="card">
-    <h3>Patrones consistentes</h3>
-    <p>La misma acción se comporta igual en app y web.</p>
-  </article>
-  <article class="card">
-    <h3>Estados y accesos claros</h3>
-    <p>Sin interrumpir el flujo natural de compra.</p>
-  </article>
+<div class="case-data">
+  <p class="case-label">Quedó fuera</p>
+  <p>Cómo sale un producto de la lista y qué mostrar cuando un favorito está agotado. Exploramos opciones, pero eran mucho esfuerzo para un MVP.</p>
 </div>
 
 <figure class="media">
-  <img src="/imagenes/project1/Proyecto1-Paso4.png" alt="Flujos de la solución: favoritos por departamento y acceso a Lo de siempre desde la home" />
+  <img src="/imagenes/project1/Validacion.png" alt="Antes: productos por fecha. Después: Haz tu súper en 15 min, con productos por departamento" />
+  <figcaption>De pestañas por fecha a productos por departamento.</figcaption>
 </figure>
 
-<!-- seccion: resultado -->
+<!-- seccion: solucion -->
 
-<div class="case-data">
-  <p class="case-label">Un mes después del lanzamiento</p>
-  <p>Contacté a usuarios para escuchar cómo la usaban. 4 de 7 no habían notado la sección: la visibilidad seguía siendo el problema.</p>
-</div>
+<h3 class="case-finding">Lanzar no bastó: 4 de 7 no la habían notado</h3>
 
-<h3>Segunda iteración: 3 hipótesis</h3>
+<p>Después del lanzamiento contacté a usuarios para escuchar cómo la usaban. La visibilidad seguía siendo el problema: estaba debajo del banner y de los departamentos. Salieron tres hipótesis.</p>
 
 <ol class="case-steps">
   <li>
     <span class="case-steps__n">1</span>
     <div>
       <h4>Subirla en la home</h4>
-      <p>Los clics pasaron de 13% a 23.7% después de moverla.</p>
+      <p>Los clics pasaron de 13% a 23.7%. A cambio, los departamentos bajaron un lugar.</p>
     </div>
   </li>
   <li>
@@ -311,8 +199,8 @@ sections:
   <li>
     <span class="case-steps__n">3</span>
     <div>
-      <h4>Cambiar el chevron</h4>
-      <p>Se descartó: es un patrón que el usuario ya conoce. No reinventamos la rueda.</p>
+      <h4>Cambiar la flecha</h4>
+      <p>Se descartó: 4 de 5 personas la entendieron sin problema.</p>
     </div>
   </li>
 </ol>
@@ -330,33 +218,61 @@ sections:
   </figure>
 </div>
 
-<figure class="media">
-  <img src="/imagenes/project1/Validacion.png" alt="Antes y después: Lo de siempre como Haz tu súper en 15 min, más arriba en la home" />
+<!-- seccion: resultado -->
+
+<h3 class="case-finding">El buscador seguía ganando, aunque compraran lo mismo</h3>
+
+<p>A mi equipo lo medían por los productos que se agregaban desde la home, y la gente se iba al buscador, que era de otro equipo. No podíamos rediseñarlo. Sí podíamos entender por qué se iban ahí.</p>
+
+<figure class="case-bars" aria-label="Desde dónde agregaron productos los usuarios en una semana">
+  <div class="case-bar" style="--value: 69.1%"><span>Buscador</span><strong>69.1%</strong></div>
+  <div class="case-bar case-bar--main" style="--value: 39.6%"><span>Nuestra sección</span><strong>39.6%</strong></div>
+  <div class="case-bar" style="--value: 36.6%"><span>Departamentos</span><strong>36.6%</strong></div>
+  <figcaption>Una persona podía usar varios caminos, por eso no suman 100%. 19.18 mil usuarios que agregaron algo en 7 días, México, 2024.</figcaption>
 </figure>
+
+<p>No era solo que no nos vieran. 4 de las 7 personas entrevistadas buscaban directo lo que necesitaban, incluso una que usaba nuestra sección seguido.</p>
+
+<div class="case-voices">
+  <figure class="case-voice">
+    <p class="case-label">Entrevista</p>
+    <p class="case-voice__quote">"En ocasiones busco el producto de manera más general (p. ej. busco 'leche entera' en vez de la marca en específico) para comparar precios y promociones."</p>
+    <figcaption>Usuario recurrente, también usaba la sección</figcaption>
+  </figure>
+</div>
+
+<p>No era un caso aislado. En la definición ya habíamos visto que la gente no solo tiene marcas favoritas: también evalúa precios y ofertas.</p>
+
+<div class="case-insight">
+  <p class="case-label">Lo que entendimos después</p>
+  <p>A la gente le gustaba comparar, aunque terminara comprando lo mismo. Igual que en el súper físico: tomas tu leche de siempre, pero antes miras la de al lado.</p>
+</div>
+
+<p>Eso cambió la pregunta. Dejó de ser "¿cómo hacemos que no se vayan al buscador?" y pasó a ser "¿qué les da el buscador que nosotros no?". La respuesta era poder comparar. Por eso, para la siguiente versión propuse mostrar productos similares junto a los de siempre.</p>
 
 <!-- seccion: impacto -->
 
-<div class="kpi-grid kpi-grid--single" aria-label="Resultado">
+<h3 class="case-finding">Cuando la subimos, más gente la usó</h3>
+
+<div class="kpi-grid kpi-grid--two" aria-label="Resultados">
   <div class="kpi">
-    <div class="kpi__value">27% → 44%</div>
-    <div class="kpi__label">de los usuarios recurrentes la usan.</div>
+    <div class="kpi__label">Clics en la sección</div>
+    <div class="kpi__value kpi__value--text">13% → 23.7%</div>
+    <div class="kpi__label">después de subirla el 24 de octubre de 2024.</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi__label">Agregar desde la home</div>
+    <div class="kpi__value kpi__value--text">10.9%</div>
+    <div class="kpi__label">en noviembre, México. Subió 2 puntos contra octubre y la meta era 7%.</div>
   </div>
 </div>
 
 <div class="case-callout">
-  <p class="case-label">Contribución al negocio</p>
-  <p>Uno de los dos factores del crecimiento de Home A2C, junto con la personalización de la home. Contribución, no logro exclusivo.</p>
+  <p class="case-label">Contribución, no logro exclusivo</p>
+  <p>El equipo atribuyó la mejora de la home a dos cosas: la personalización y esta sección.</p>
 </div>
 
-<h3>Lo que todavía faltaba</h3>
-
-<ul>
-  <li>Priorizar por frecuencia real (el azúcar no se compra cada semana)</li>
-  <li>Sugerir productos similares y Marca Jüsto</li>
-  <li>Señal negativa: "ya no lo compro"</li>
-  <li>Sustitutos cuando un favorito está agotado</li>
-  <li>Compartir la lista por WhatsApp</li>
-</ul>
+<p><strong>Qué faltó.</strong> No medimos si la gente hacía su súper más rápido, aunque el nombre prometía 15 minutos. Tampoco tengo una comparación confiable con la versión por fechas. Y las entrevistas fueron pocas: 7 personas, dos de ellas de Jüsto.</p>
 
 <!-- seccion: reflexion -->
 
@@ -364,4 +280,4 @@ sections:
   <p>"Los problemas de adopción no siempre se resuelven con más funcionalidades, sino con mejores decisiones sobre qué mostrar, cuándo y por qué."</p>
 </blockquote>
 
-<p>Entender el hábito del usuario y representarlo de forma clara fue más efectivo que intentar modificar su comportamiento.</p>
+<p>Funcionó entender el hábito del usuario y representarlo de forma clara, sin intentar modificar su comportamiento.</p>

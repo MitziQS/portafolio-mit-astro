@@ -1,10 +1,12 @@
 # Propuesta del caso «¿Lo de siempre?»
 
-Estado al 25 de diciembre de 2026: la propuesta está en `main` como **borrador**.
-No se ve en el sitio publicado; el caso visible sigue siendo `proyecto-1.md`.
+Estado al 25 de diciembre de 2026: el caso nuevo está **publicado** en
+`/projects/proyecto-1`, **sin** las 10 cifras y frases de la tabla.
 
-- Archivo: `src/content/projects/proyecto-1-propuesta.md` (`draftOf: 'proyecto-1'`)
-- Ver en local: `npm run dev` y abrir `/comparar/proyecto-1/`
+- Publicado: `src/content/projects/proyecto-1.md`
+- Borrador con las 10 cifras de ejemplo: `src/content/projects/proyecto-1-propuesta.md`
+  (solo local, `draftOf: 'proyecto-1'`)
+- Comparar en local: `npm run dev` y abrir `/comparar/proyecto-1/`
 
 ## Datos de ejemplo (inventados) por reemplazar
 
@@ -41,11 +43,9 @@ grep -n "dato-ejemplo" src/content/projects/proyecto-1-propuesta.md
   confirmar que ambas salen de las mismas entrevistas y son correctas.
 - **39.6%**, **69.1%** y **36.6%**: confirmar contra la captura original.
 
-## Para publicar la propuesta
+## Para agregar un dato validado
 
-Solo cuando no quede ningún `dato-ejemplo`:
-
-1. Pasar el contenido a `proyecto-1.md`, sin la línea `draftOf`
-   (así la URL sigue siendo `/projects/proyecto-1`).
-2. Borrar `proyecto-1-propuesta.md`.
-3. Correr `npm run build` y revisar el resultado antes de subir.
+1. Copiar su tarjeta o frase del borrador a `proyecto-1.md`, con el número real
+   y sin la clase `dato-ejemplo`.
+2. Correr `npm run build` y revisar el resultado antes de subir.
+3. Cuando ya no quede nada por recuperar, borrar `proyecto-1-propuesta.md`.
