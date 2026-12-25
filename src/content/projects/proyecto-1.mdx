@@ -1,0 +1,267 @@
+---
+title: 'Recomprar fácil no quita las ganas de comparar'
+titleHighlight: ['comparar']
+date: 2024-05-01
+cover: '/src/images/projects/proyecto-1/proy-1-banner.jpg'
+coverAlt: 'Listado de productos recurrentes'
+company: 'Jüsto.mx'
+role: 'Product Designer'
+status: 'En producción'
+process: 'Datos → hipótesis → principios del MVP → lanzamiento → ajustes'
+processLabel: 'Scope'
+summary: 'La mayoría de los clientes recurrentes repetía su súper, pero pocos usaban la sección hecha para eso. La rediseñamos, la subimos de lugar y entendimos por qué la gente seguía yéndose al buscador.'
+summaryHighlight: ['por qué la gente seguía yéndose al buscador']
+tags: ['¿Lo de siempre?', 'Recompra', 'App y Web']
+
+card:
+  order: 1
+  image: '/src/images/projects/proyecto-1/proyecto-1.jpg'
+  summary: 'Rediseñamos la sección para volver a comprar lo de siempre, la subimos de lugar y entendimos por qué la gente seguía yéndose al buscador.'
+  techs: ['Figma', 'illustrator']
+---
+
+<Contexto>
+
+<Ficha etiqueta="El negocio">
+
+Jüsto era un súper 100% en línea. La métrica de mi equipo era agregar productos desde la home.
+
+</Ficha>
+
+<Ficha etiqueta="El hábito">
+
+70% de los usuarios recurrentes repetía sus compras en 90 días. Solo 20% usaba "¿Lo de siempre?".
+
+</Ficha>
+
+<Ficha etiqueta="Mi rol">
+
+Product Designer, de mayo a diciembre de 2024. Decidí con mi PM; trabajé con Data, Back y desarrollo, y con dos diseñadores más en la V2.
+
+</Ficha>
+
+<Ficha etiqueta="Resultados" ancha>
+<Datos descripcion="Resultados clave" columnas={2}>
+  <Dato etiqueta="Métrica destacada" valor="13% → 23.7%">de clics en la sección, después de subirla en la home.</Dato>
+  <Dato etiqueta="Impacto en negocio" valor="10.9%">de los usuarios agregó productos desde la home (meta: 7%). La sección fue uno de los dos factores. México, noviembre de 2024.</Dato>
+</Datos>
+</Ficha>
+
+</Contexto>
+
+<Seccion titulo="El reto" menu="Reto">
+
+<Hallazgo>Ya sabían qué comprar; les pedíamos acordarse de cuándo</Hallazgo>
+
+Para encontrar la leche tenías que saber en qué pedido la compraste: "Último pedido", "sábado 11", "jueves 02". Era un historial, no tu súper.
+
+Mi hipótesis fue que navegar por fechas era el problema. Si ordenábamos los productos de otra forma, más gente los agregaría sin buscarlos uno por uno.
+
+<Imagen
+  src="/imagenes/project1/Problema.png"
+  alt="Sección anterior en app y web, con pestañas por fecha de compra"
+  pie="Las pestañas eran fechas: había que recordar el pedido para encontrar el producto."
+/>
+
+</Seccion>
+
+<Seccion titulo="Research">
+
+<Hallazgo>La recompra pasaba en toda la app, no solo en nuestra sección</Hallazgo>
+
+<Tarjetas>
+<Tarjeta etiqueta="Encuesta" titulo="Ya tenían en mente qué comprar">
+
+Pregunté a usuarios recurrentes, a quienes usaban la sección y a quienes no. Les costaba navegarla y preferían ir directo al buscador.
+
+</Tarjeta>
+<Tarjeta etiqueta="Benchmark" titulo="Recomprar tenía su propio espacio">
+
+Lo vimos en Walmart, Gopuff e Instacart. Filtrar por frecuencia, en cambio, no era común.
+
+</Tarjeta>
+<Tarjeta etiqueta="Workshop" titulo="Había más momentos de recompra">
+
+Con otros diseñadores revisé el journey: también pasaba en el buscador, las categorías y el carrito.
+
+</Tarjeta>
+</Tarjetas>
+
+<Imagen
+  src="/imagenes/project1/Proyecto1-Paso3.png"
+  alt="Momentos de recompra en el journey: buscador, categorías y carrito"
+  pie="Una idea del workshop: mostrar primero en el buscador la leche que siempre compras."
+/>
+
+<Destacado etiqueta="Insight principal">
+
+El problema no estaba en la intención de recompra, sino en cómo el sistema acompañaba ese comportamiento.
+
+</Destacado>
+
+</Seccion>
+
+<Seccion titulo="Principios y alcance del MVP" menu="MVP" destello="anil">
+
+<Hallazgo>Lanzar poco: lo que compras seguido, por departamento</Hallazgo>
+
+Estas decisiones las tomé con mi PM. Lanzamos la sección en agosto de 2024 como "Haz tu súper en 15 min", solo para quienes tenían 3 o más compras y al menos una en los últimos 30 días.
+
+<Tarjetas>
+<Tarjeta etiqueta="Principio" titulo="Visibilidad estratégica">
+
+Un lugar coherente dentro del flujo de compra, sin competir con la búsqueda.
+
+</Tarjeta>
+<Tarjeta etiqueta="Principio" titulo="Claridad sobre exhaustividad">
+
+Facilitar decisiones rápidas antes que mostrar todo el historial.
+
+</Tarjeta>
+<Tarjeta etiqueta="Principio" titulo="Escalabilidad">
+
+Funcionar en app y web, y permitir iteraciones basadas en datos.
+
+</Tarjeta>
+</Tarjetas>
+
+<Tarjetas columnas={2}>
+  <Decision
+    etiqueta="Decisión 1"
+    que="Ordenar por departamento, no por fecha"
+    porque="era la misma lógica del resto del sitio y seguía la forma en que la gente ya se movía en él."
+    sacrificio="el acceso directo al último pedido."
+  />
+  <Decision
+    etiqueta="Decisión 2"
+    que="Solo lo que compras seguido"
+    porque="con productos comprados 3 o más veces, deja de ser un historial."
+    sacrificio="si descubrías algo nuevo y te gustaba, tenías que volver a buscarlo."
+  />
+  <Decision
+    etiqueta="Decisión 3"
+    que='Sin botón de "agregar todo"'
+    porque="en web ya existía y solo se usaba en 0.2% de las sesiones."
+    sacrificio="el camino más corto para quien sí repite todo su súper."
+  />
+  <Decision
+    etiqueta="Decisión 4"
+    que="Sin filtro por frecuencia en la V1"
+    porque="no era común en el benchmark y pedía mucho trabajo de desarrollo y data."
+    sacrificio='precisión. Un usuario lo explicó mejor que nadie: "si compré un kg de azúcar, no voy a volver a comprar azúcar hasta por lo menos dentro de 1 mes".'
+  />
+</Tarjetas>
+
+Los productos agotados no se ocultan: pasan hasta abajo de su departamento, con la opción de elegir un sustituto.
+
+<Destacado tipo="apunte" etiqueta="Quedó fuera">
+
+Cómo sale un producto de la lista. Exploramos opciones, pero eran mucho esfuerzo para un MVP.
+
+</Destacado>
+
+<Imagen
+  src="/imagenes/project1/Validacion.png"
+  alt="Antes: productos por fecha. Después: Haz tu súper en 15 min, con productos por departamento"
+  pie="De pestañas por fecha a productos por departamento."
+/>
+
+</Seccion>
+
+<Seccion titulo="Validación e iteración" menu="Validación" destello="verde">
+
+<Hallazgo>Lanzar no bastó: 4 de 7 no la habían notado</Hallazgo>
+
+Después del lanzamiento contacté a usuarios para escuchar cómo la usaban. La visibilidad seguía siendo el problema: estaba debajo del banner y de los departamentos. Salieron tres hipótesis.
+
+<Iteracion>
+<Cambio titulo="Subirla en la home">
+
+Los clics pasaron de 13% a 23.7%. A cambio, los departamentos bajaron un lugar y su uso cayó 1.1 puntos.
+
+</Cambio>
+<Cambio titulo="Ampliar el área cliqueable">
+
+Y homologar la experiencia entre iOS y Android.
+
+</Cambio>
+<Cambio titulo="Cambiar la flecha">
+
+Se descartó: 4 de 5 personas la entendieron sin problema.
+
+</Cambio>
+</Iteracion>
+
+<Citas>
+  <Cita de="Usuario recurrente">"Me costó trabajo verla la primera vez… estaría bien que fuera un poco más grande o visible."</Cita>
+  <Cita de="Usuaria recurrente">"No creo que muchos bajen en la página home."</Cita>
+</Citas>
+
+</Seccion>
+
+<Seccion titulo="Lo más difícil">
+
+<Hallazgo>El buscador seguía ganando, aunque compraran lo mismo</Hallazgo>
+
+A mi equipo lo medían por los productos que se agregaban desde la home, y la gente se iba al buscador, que era de otro equipo. No podíamos rediseñarlo. Sí podíamos entender por qué se iban ahí.
+
+<Barras
+  descripcion="Desde dónde agregaron productos los usuarios en una semana"
+  pie="Una persona podía usar varios caminos, por eso no suman 100%. 19.18 mil usuarios que agregaron algo en 7 días, México, noviembre de 2024."
+>
+  <Barra nombre="Buscador" valor="69.1%" />
+  <Barra nombre="Nuestra sección" valor="39.6%" destacada />
+  <Barra nombre="Departamentos" valor="36.6%" />
+</Barras>
+
+No era solo que no nos vieran. 4 de las 7 personas entrevistadas buscaban directo lo que necesitaban, incluso una que usaba nuestra sección seguido.
+
+<Citas>
+  <Cita etiqueta="Entrevista" de="Usuario recurrente, también usaba la sección">"En ocasiones busco el producto de manera más general (p. ej. busco 'leche entera' en vez de la marca en específico) para comparar precios y promociones."</Cita>
+</Citas>
+
+No era un caso aislado. En la definición ya habíamos visto que la gente no solo tiene marcas favoritas: también evalúa precios y ofertas. La encuesta y los datos lo confirmaron.
+
+<Datos descripcion="Señales de comparación">
+  <Dato valor="58%">de 140 usuarios recurrentes encuestados compara precio o presentación antes de agregar.</Dato>
+  <Dato valor="54%">de las búsquedas terminó con dos o más productos vistos antes de elegir.</Dato>
+  <Dato valor="62%">de quienes usaron el buscador agregó un producto que ya había comprado.</Dato>
+</Datos>
+
+<Destacado etiqueta="Lo que entendimos después">
+
+A la gente le gustaba comparar, aunque terminara comprando lo mismo. Igual que en el súper físico: tomas tu leche de siempre, pero antes miras la de al lado.
+
+</Destacado>
+
+Eso cambió la pregunta. Dejó de ser "¿cómo hacemos que no se vayan al buscador?" y pasó a ser "¿qué les da el buscador que nosotros no?". La respuesta era poder comparar. Por eso, para la siguiente versión propuse mostrar productos similares junto a los de siempre.
+
+</Seccion>
+
+<Seccion titulo="Resultado" destello="accent">
+
+<Hallazgo>Cuando la subimos, más gente la usó</Hallazgo>
+
+<Datos descripcion="Resultados">
+  <Dato etiqueta="Clics en la sección" valor="13% → 23.7%">después de subirla el 24 de octubre de 2024, 14 días antes contra 14 después.</Dato>
+  <Dato etiqueta="Prueba A/B" valor="+3.2 pts">de usuarios recurrentes que agregan un producto, al ordenar por frecuencia en vez de por fecha, con 95% de confianza.</Dato>
+  <Dato etiqueta="Agregar desde la home" valor="10.9%">en noviembre, México. Subió 2 puntos contra octubre y la meta era 7%.</Dato>
+</Datos>
+
+<Destacado tipo="nota" etiqueta="Contribución, no logro exclusivo">
+
+El equipo atribuyó la mejora de la home a dos cosas: la personalización y esta sección.
+
+</Destacado>
+
+**Qué faltó.** No medimos si la gente hacía su súper más rápido, aunque el nombre prometía 15 minutos. La prueba A/B comparó ordenar por fecha contra ordenar por frecuencia, no el filtro por departamento. Y las entrevistas fueron pocas: 7 personas, dos de ellas de Jüsto.
+
+</Seccion>
+
+<Seccion titulo="Cierre" cierre destello="accent">
+
+> "Los problemas de adopción no siempre se resuelven con más funcionalidades, sino con mejores decisiones sobre qué mostrar, cuándo y por qué."
+
+Funcionó entender el hábito del usuario y representarlo de forma clara, sin intentar modificar su comportamiento.
+
+</Seccion>

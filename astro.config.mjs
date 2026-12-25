@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config'
 import { URL } from './src/data/constants'
+import mdx from '@astrojs/mdx'
 import icon from 'astro-icon'
 import i18n from '@astrolicious/i18n'
 import sitemap from 'astro-sitemap'
@@ -19,6 +20,8 @@ export default defineConfig({
   compressHTML: false,
   integrations: [
     icon(),
+    // Sin smartypants: respeta las comillas tal como están escritas
+    mdx({ smartypants: false }),
     i18n({
       defaultLocale: 'es',
       locales: ['es']

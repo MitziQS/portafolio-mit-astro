@@ -1,0 +1,14 @@
+---
+// Tarjeta de <Contexto>. Con "ancha" ocupa toda la fila.
+import SummaryCard from '../SummaryCard.astro'
+
+interface Props {
+  etiqueta: string
+  ancha?: boolean
+}
+
+const { etiqueta, ancha = false } = Astro.props
+const text = await Astro.slots.render('default')
+---
+
+<SummaryCard label={etiqueta} text={text} place={ancha ? 'full' : undefined} />

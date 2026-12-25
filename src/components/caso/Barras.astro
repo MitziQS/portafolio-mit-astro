@@ -1,0 +1,15 @@
+---
+// Barras horizontales. Dentro van piezas <Barra>.
+interface Props {
+  // Qué compara la gráfica, para lectores de pantalla
+  descripcion: string
+  pie?: string
+}
+
+const { descripcion, pie } = Astro.props
+---
+
+<figure class="case-bars" aria-label={descripcion}>
+  <slot />
+  {pie && <figcaption>{pie}</figcaption>}
+</figure>

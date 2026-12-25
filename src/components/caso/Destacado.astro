@@ -1,0 +1,19 @@
+---
+// Recuadro con etiqueta: "idea" (color del caso), "nota" (línea al lado) o "apunte" (borde)
+interface Props {
+  etiqueta: string
+  tipo?: 'idea' | 'nota' | 'apunte'
+}
+
+const { etiqueta, tipo = 'idea' } = Astro.props
+const clases = {
+  idea: 'case-insight',
+  nota: 'case-callout',
+  apunte: 'case-data'
+}
+---
+
+<div class={clases[tipo]}>
+  <p class="case-label">{etiqueta}</p>
+  <slot />
+</div>

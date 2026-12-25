@@ -1,0 +1,18 @@
+---
+// Decisión: qué se hizo, por qué y qué se sacrificó
+import Tarjeta from './Tarjeta.astro'
+
+interface Props {
+  etiqueta?: string
+  que: string
+  porque: string
+  sacrificio: string
+}
+
+const { etiqueta = 'Decisión', que, porque, sacrificio } = Astro.props
+---
+
+<Tarjeta etiqueta={etiqueta} titulo={que}>
+  <p><strong>Por qué:</strong> {porque}</p>
+  <p><strong>Qué sacrificamos:</strong> {sacrificio}</p>
+</Tarjeta>

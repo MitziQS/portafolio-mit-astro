@@ -1,0 +1,15 @@
+---
+interface Props {
+  valor: string
+  // Nombre del dato, arriba del número
+  etiqueta?: string
+}
+
+const { valor, etiqueta } = Astro.props
+---
+
+<div class="kpi">
+  {etiqueta && <div class="kpi__label">{etiqueta}</div>}
+  <div class:list={['kpi__value', etiqueta && 'kpi__value--text']}>{valor}</div>
+  <div class="kpi__label"><slot /></div>
+</div>

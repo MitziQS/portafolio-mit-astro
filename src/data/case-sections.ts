@@ -1,4 +1,4 @@
-// Plantilla de los casos: el orden de esta lista es el orden en la página y en el menú.
+// Plantilla anterior, solo para los casos en .md: el orden de esta lista es el orden en la página y en el menú.
 export const CASE_SECTIONS = [
   { key: 'problema', title: 'Problema', label: 'Problema' },
   { key: 'objetivos', title: 'Objetivos', label: 'Objetivos' },
@@ -33,7 +33,7 @@ interface CaseContent {
 const SECTION_MARK = /<!--\s*seccion:\s*([\w-]+)\s*-->/
 const OUTSIDE_MARK = /<!--\s*fuera-de-seccion\s*-->/
 
-const toId = (label: string): string =>
+export const toId = (label: string): string =>
   label
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')

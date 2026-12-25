@@ -1,0 +1,15 @@
+---
+interface Props {
+  titulo: string
+}
+
+const { titulo } = Astro.props
+---
+
+<li>
+  <span class="case-steps__n" aria-hidden="true"></span>
+  <div>
+    <h4>{titulo}</h4>
+    <slot />
+  </div>
+</li>

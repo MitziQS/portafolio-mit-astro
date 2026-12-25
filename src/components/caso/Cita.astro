@@ -1,0 +1,15 @@
+---
+interface Props {
+  // Quién lo dijo, sin nombre
+  de: string
+  etiqueta?: string
+}
+
+const { de, etiqueta = 'Voces' } = Astro.props
+---
+
+<figure class="case-voice">
+  <p class="case-label">{etiqueta}</p>
+  <p class="case-voice__quote"><slot /></p>
+  <figcaption>{de}</figcaption>
+</figure>

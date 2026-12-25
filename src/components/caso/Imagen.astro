@@ -1,0 +1,15 @@
+---
+interface Props {
+  src: string
+  alt: string
+  // Qué mirar en la imagen
+  pie?: string
+}
+
+const { src, alt, pie } = Astro.props
+---
+
+<figure class="media">
+  <img src={src} alt={alt} />
+  {pie && <figcaption>{pie}</figcaption>}
+</figure>

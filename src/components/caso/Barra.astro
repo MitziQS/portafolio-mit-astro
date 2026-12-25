@@ -1,0 +1,17 @@
+---
+interface Props {
+  nombre: string
+  // Porcentaje, p. ej. "39.6%"
+  valor: string
+  destacada?: boolean
+}
+
+const { nombre, valor, destacada = false } = Astro.props
+---
+
+<div
+  class:list={['case-bar', destacada && 'case-bar--main']}
+  style={`--value: ${valor}`}
+>
+  <span>{nombre}</span><strong>{valor}</strong>
+</div>

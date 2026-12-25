@@ -1,0 +1,120 @@
+---
+// Cuerpo de los casos que siguen en .md con la plantilla anterior (se va cuando todos usen piezas)
+import type { CollectionEntry } from 'astro:content'
+import { buildCaseSections } from '../data/case-sections'
+import SummaryCard from './SummaryCard.astro'
+
+interface Props {
+  project: CollectionEntry<'projects'>
+}
+const { project } = Astro.props
+
+const files = import.meta.glob<{ compiledContent: () => Promise<string> }>(
+  '/src/content/projects/*.md',
+  { eager: true }
+)
+const html =
+  await files[`/src/content/projects/${project.id}`].compiledContent()
+const { intro, sections } = buildCaseSections(
+  html,
+  project.data.sections,
+  project.id
+)
+
+// Color del destello según la sección
+const glowBySection: Record<string, string> = {
+  investigacion: 'case',
+  diseno: 'case',
+  problema: 'case',
+  hallazgos: 'case',
+  solucion: 'case',
+  definicion: 'anil',
+  objetivos: 'anil',
+  liderazgo: 'anil',
+  ideacion: 'verde',
+  reto: 'case',
+  research: 'case',
+  sintesis: 'anil',
+  mvp: 'anil',
+  arquitectura: 'verde',
+  impacto: 'accent',
+  cierre: 'accent',
+  proceso: 'verde',
+  validacion: 'verde',
+  entrega: 'accent',
+  resultado: 'accent',
+  aprendizaje: 'accent',
+  reflexion: 'accent'
+}
+
+const cards = project.data.cards.filter((card) => card.show)
+const sideCards = cards.filter((card) => card.place === 'side')
+const fullCards = cards.filter((card) => card.place === 'full')
+const mainCards = cards.filter((card) => !card.place)
+const hasSide = sideCards.length > 0
+---
+
+{
+  cards.length > 0 && (
+    <section class="summary" aria-labelledby="resumen" data-sec="accent">
+      <h2 id="resumen" class="summary__title" data-menu="Resumen">
+        Resumen
+      </h2>
+      <div
+        class:list={[
+          'summary__grid',
+          !hasSide && `summary__grid--${mainCards.length}`
+        ]}
+      >
+        {hasSide ? (
+          <>
+            <div class="summary__main">
+              {mainCards.map((card) => (
+                <SummaryCard {...card} />
+              ))}
+            </div>
+            <aside class="summary__side" aria-label="Detalles del proyecto">
+              {sideCards.map((card) => (
+                <SummaryCard {...card} />
+              ))}
+            </aside>
+          </>
+        ) : (
+          mainCards.map((card) => <SummaryCard {...card} />)
+        )}
+        {fullCards.map((card) => (
+          <SummaryCard {...card} />
+        ))}
+      </div>
+    </section>
+  )
+}
+
+{intro.trim() && <div class="case-note" set:html={intro} />}
+
+{
+  sections.map(({ id, title, label, inside, outside }) => {
+    const sec = glowBySection[id] ?? 'case'
+    return (
+      <>
+        <section class="step step--main" aria-labelledby={id} data-sec={sec}>
+          <div class="step__aside">
+            <h2 id={id} class="headline-2 section-title" data-menu={label}>
+              {title}
+            </h2>
+          </div>
+          <div class="step__body">
+            <Fragment set:html={inside} />
+          </div>
+        </section>
+        {outside.trim() && (
+          <div class="step-continuation" data-sec={sec}>
+            <div class="step__body">
+              <Fragment set:html={outside} />
+            </div>
+          </div>
+        )}
+      </>
+    )
+  })
+}

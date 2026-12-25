@@ -53,6 +53,7 @@ export const collections = {
           })
         )
         .default([]),
+      // Solo para los .md con la plantilla anterior; los .mdx no la usan
       sections: z
         .object(
           Object.fromEntries(
@@ -60,6 +61,7 @@ export const collections = {
           )
         )
         .strict()
+        .default({})
     })
   })
 }

@@ -1,0 +1,10 @@
+---
+// Fila de piezas <Tarjeta> o <Decision>
+interface Props {
+  columnas?: 2 | 3
+}
+
+const { columnas = 3 } = Astro.props
+---
+
+<div class={`grid-${columnas}`}><slot /></div>

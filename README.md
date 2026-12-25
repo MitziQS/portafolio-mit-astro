@@ -20,7 +20,7 @@ pnpm build     # compila el sitio en dist/
 ## Dónde está el contenido
 
 - `src/locales/es/common.json`: textos de la home, experiencia y datos de contacto.
-- `src/content/projects/`: los casos de estudio, uno por archivo `.md`.
+- `src/content/projects/`: los casos de estudio, uno por archivo. Los `.mdx` se arman con piezas; los `.md` siguen con la plantilla anterior.
 
 ## Créditos
 

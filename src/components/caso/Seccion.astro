@@ -1,0 +1,30 @@
+---
+// Sección del caso. Cada una aparece sola en el índice, en el orden en que se escribe.
+import { toId } from '../../data/case-sections'
+
+interface Props {
+  titulo: string
+  // Nombre corto para el índice; si falta, se usa el título
+  menu?: string
+  // Última sección del caso: frase final más chica y menos espacio
+  cierre?: boolean
+  // Color del destello de fondo mientras se lee
+  destello?: 'case' | 'anil' | 'verde' | 'accent'
+}
+
+const { titulo, menu = titulo, cierre = false, destello = 'case' } = Astro.props
+const id = toId(menu)
+---
+
+<section
+  class:list={['step', 'step--main', cierre && 'step--cierre']}
+  aria-labelledby={id}
+  data-sec={destello}
+>
+  <div class="step__aside">
+    <h2 id={id} class="headline-2 section-title" data-menu={menu}>{titulo}</h2>
+  </div>
+  <div class="step__body">
+    <slot />
+  </div>
+</section>

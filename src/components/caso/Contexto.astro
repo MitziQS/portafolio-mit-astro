@@ -1,0 +1,17 @@
+---
+// Tarjetas de contexto antes de la primera sección. Dentro van piezas <Ficha>.
+interface Props {
+  titulo?: string
+  // Tarjetas por fila en escritorio
+  columnas?: 1 | 2 | 3
+}
+
+const { titulo = 'Resumen', columnas = 3 } = Astro.props
+---
+
+<section class="summary" aria-labelledby="resumen" data-sec="accent">
+  <h2 id="resumen" class="summary__title" data-menu={titulo}>{titulo}</h2>
+  <div class:list={['summary__grid', `summary__grid--${columnas}`]}>
+    <slot />
+  </div>
+</section>
