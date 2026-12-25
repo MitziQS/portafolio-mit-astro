@@ -13,6 +13,8 @@ export const collections = {
     type: 'content',
     schema: z.object({
       title: z.string(),
+      // Borrador de otro caso (slug): solo se ve en local y no aparece en la home
+      draftOf: z.string().optional(),
       // Palabras del título que van en serif itálica con degradado (opcional)
       titleHighlight: z.array(z.string()).optional(),
       // Frases de la intro (summary) que van en serif itálica (opcional)

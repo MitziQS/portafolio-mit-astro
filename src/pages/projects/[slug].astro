@@ -9,7 +9,11 @@ import '../../styles/case-study.css'
 import { accentHtml } from '../../utils/accent'
 
 export async function getStaticPaths() {
-  const projects = await getCollection('projects')
+  // Los borradores solo existen en local
+  const projects = await getCollection(
+    'projects',
+    ({ data }) => import.meta.env.DEV || data.draftOf === undefined
+  )
   return projects.map((p) => ({
     params: { slug: p.slug },
     props: { project: p }
@@ -25,6 +29,13 @@ const files = import.meta.glob<{ compiledContent: () => Promise<string> }>(
 )
 const html =
   await files[`/src/content/projects/${project.id}`].compiledContent()
+// Un dato de ejemplo nunca se publica
+if (
+  import.meta.env.PROD &&
+  `${html}${JSON.stringify(project.data)}`.includes('dato-ejemplo')
+) {
+  throw new Error(`${project.id}: todavía tiene datos de ejemplo.`)
+}
 const { intro, sections } = buildCaseSections(
   html,
   project.data.sections,
@@ -40,10 +51,12 @@ const navItems = [
 ]
 
 // Orden de los casos, color y siguiente caso
-const projects = (await getCollection('projects')).sort(
-  (a, b) => a.data.card.order - b.data.card.order
+const projects = (
+  await getCollection('projects', ({ data }) => data.draftOf === undefined)
+).sort((a, b) => a.data.card.order - b.data.card.order)
+const position = projects.findIndex(
+  (p) => p.slug === (project.data.draftOf ?? project.slug)
 )
-const position = projects.findIndex((p) => p.id === project.id)
 const total = projects.length
 const pad = (n: number): string => String(n).padStart(2, '0')
 const caseColors = ['terracota', 'anil', 'verde'] as const

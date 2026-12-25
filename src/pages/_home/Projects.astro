@@ -8,9 +8,9 @@ const { title, preview } = t('projects', {
   returnObjects: true
 })
 
-const projects = (await getCollection('projects')).sort(
-  (a, b) => a.data.card.order - b.data.card.order
-)
+const projects = (
+  await getCollection('projects', ({ data }) => data.draftOf === undefined)
+).sort((a, b) => a.data.card.order - b.data.card.order)
 
 // Colores de bloque en orden: terracota, añil, verde
 const colors = ['--block-terracota', '--block-anil', '--block-verde']

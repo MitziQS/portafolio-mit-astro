@@ -1,0 +1,110 @@
+---
+// Comparador local: caso actual a la izquierda, propuesta a la derecha. No se publica.
+import { getCollection } from 'astro:content'
+
+export async function getStaticPaths() {
+  if (import.meta.env.PROD) return []
+  const drafts = await getCollection(
+    'projects',
+    ({ data }) => data.draftOf !== undefined
+  )
+  return drafts.map((draft) => ({
+    params: { slug: draft.data.draftOf },
+    props: { draft: draft.slug }
+  }))
+}
+
+const { slug } = Astro.params
+const { draft } = Astro.props
+const versions = [
+  { name: 'Actual', src: `/projects/${slug}/` },
+  { name: 'Propuesta', src: `/projects/${draft}/` }
+]
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Comparar: actual y propuesta</title>
+  </head>
+  <body>
+    {
+      versions.map(({ name, src }) => (
+        <section>
+          <h1>
+            {name} <a href={src}>Abrir sola</a>
+          </h1>
+          <div class="frame">
+            <iframe src={src} title={name} />
+          </div>
+        </section>
+      ))
+    }
+  </body>
+</html>
+
+<style>
+  body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    height: 100vh;
+    margin: 0;
+    padding: 12px;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+    color: #1c1c1c;
+    background: #e9e9e9;
+  }
+
+  section {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 16px;
+  }
+
+  a {
+    margin-left: 8px;
+    font-size: 14px;
+    font-weight: 400;
+    color: inherit;
+  }
+
+  .frame {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #fff;
+  }
+
+  /* Cada página se dibuja a 1280px, como en escritorio, y se reduce para caber */
+  iframe {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 1280px;
+    border: 0;
+    transform-origin: 0 0;
+  }
+</style>
+
+<script>
+  const fit = (): void => {
+    document.querySelectorAll('iframe').forEach((frame) => {
+      const box = frame.parentElement as HTMLElement
+      const scale = box.clientWidth / 1280
+      frame.style.transform = `scale(${scale})`
+      frame.style.height = `${box.clientHeight / scale}px`
+    })
+  }
+  fit()
+  window.addEventListener('resize', fit)
+</script>
