@@ -95,7 +95,10 @@ const meta: { label: string; value?: string; note?: string }[] = [
     value: String(project.data.date.getFullYear()),
     note: project.data.status
   },
-  { label: 'Proceso', value: project.data.process }
+  {
+    label: project.data.processLabel ?? 'Proceso',
+    value: project.data.process
+  }
 ].filter((item) => item.value)
 
 // Color del destello según la sección

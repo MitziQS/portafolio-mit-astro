@@ -1062,3 +1062,10 @@ html:has(.case-layout) {
     margin-left: 0;
   }
 }
+
+/* Dos métricas lado a lado */
+@media (width > 900px) {
+  .kpi-grid--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

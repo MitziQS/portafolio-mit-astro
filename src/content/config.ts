@@ -30,6 +30,8 @@ export const collections = {
       status: z.string().optional(),
       // Proceso en una línea, se muestra en la fila de datos (opcional)
       process: z.string().optional(),
+      // Nombre de ese dato en la fila (por defecto «Proceso»)
+      processLabel: z.string().optional(),
       summary: z.string(),
       tags: z.array(z.string()).default([]),
       card: z.object({
