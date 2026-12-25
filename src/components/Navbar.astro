@@ -167,6 +167,17 @@ const crowded = caseNav !== undefined && links.length > 6
     }
   }
 
+  /* Home: el menú central con el mismo alto que las píldoras laterales */
+  @media (width >= 1024px) {
+    .topbar:not(.topbar--case) {
+      align-items: stretch;
+
+      & nav#menu ul {
+        padding-block: 4px;
+      }
+    }
+  }
+
   nav#menu ul {
     display: none;
     align-items: center;
