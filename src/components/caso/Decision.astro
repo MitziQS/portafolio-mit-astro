@@ -1,12 +1,13 @@
 ---
-// Decisión: qué se hizo, por qué y qué se sacrificó
+// Decisión: qué se hizo, por qué y, si aplica, qué se sacrificó
 import Tarjeta from './Tarjeta.astro'
 
 interface Props {
   etiqueta?: string
   que: string
   porque: string
-  sacrificio: string
+  // Solo si de verdad se renunció a algo
+  sacrificio?: string
 }
 
 const { etiqueta = 'Decisión', que, porque, sacrificio } = Astro.props
@@ -14,5 +15,11 @@ const { etiqueta = 'Decisión', que, porque, sacrificio } = Astro.props
 
 <Tarjeta etiqueta={etiqueta} titulo={que}>
   <p><strong>Por qué:</strong> {porque}</p>
-  <p><strong>Qué sacrificamos:</strong> {sacrificio}</p>
+  {
+    sacrificio && (
+      <p>
+        <strong>Qué sacrificamos:</strong> {sacrificio}
+      </p>
+    )
+  }
 </Tarjeta>

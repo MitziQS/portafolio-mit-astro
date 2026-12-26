@@ -20,12 +20,13 @@ export async function getStaticPaths() {
 type Props = { project: CollectionEntry<'projects'> }
 const { project } = Astro.props as Props
 
-// Un dato de ejemplo nunca se publica
+// Un dato de ejemplo o pendiente nunca se publica
+const contenido = `${project.body}${JSON.stringify(project.data)}`
 if (
   import.meta.env.PROD &&
-  `${project.body}${JSON.stringify(project.data)}`.includes('dato-ejemplo')
+  ['dato-ejemplo', '[FALTA'].some((marca) => contenido.includes(marca))
 ) {
-  throw new Error(`${project.id}: todavía tiene datos de ejemplo.`)
+  throw new Error(`${project.id}: todavía tiene datos de ejemplo o pendientes.`)
 }
 
 // Los .mdx se arman con piezas; los .md siguen con la plantilla anterior

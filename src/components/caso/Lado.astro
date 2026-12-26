@@ -1,0 +1,16 @@
+---
+interface Props {
+  etiqueta: string
+  src: string
+  alt: string
+  // Qué mirar en la imagen
+  pie: string
+}
+
+const { etiqueta, src, alt, pie } = Astro.props
+---
+
+<figure>
+  <img src={src} alt={alt} />
+  <figcaption><strong>{etiqueta}</strong>{pie}</figcaption>
+</figure>
