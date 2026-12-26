@@ -1,0 +1,235 @@
+---
+title: 'Pagos y Comisiones'
+date: 2021-07-19
+cover: '/src/images/projects/proyecto-3/proy-3-banner.jpg'
+coverAlt: 'Alberca de un hotel resort en Cancún'
+company: 'Hotel resort (Cancún)'
+role: 'UX/UI Designer'
+process: 'Entrevistas → fases → prototipo → validación'
+processLabel: 'Scope'
+summary: 'Capturar una afiliación tomaba hasta 40 minutos y cerrarla podía llevar días, entre varias personas del hotel. Rediseñamos el sistema para hacerla trazable, con estados y requisitos claros para cerrar el contrato antes del checkout.'
+summaryHighlight: ['estados y requisitos claros']
+tags: ['Hotelería', 'Sistema interno', 'Prevención de errores']
+
+card:
+  order: 3
+  image: '/src/images/projects/proyecto-3/proyecto-3.jpg'
+  summary: 'Capturar una afiliación tomaba hasta 40 minutos y cerrarla podía llevar días, entre varias personas del hotel. Rediseñamos el sistema para hacerla trazable, con estados y requisitos claros para cerrar el contrato antes del checkout.'
+  techs: ['Figma']
+---
+
+<Contexto>
+
+<Ficha etiqueta="El negocio">
+
+Una cadena hotelera vende membresías a sus huéspedes durante su estancia. Dos sistemas internos llevan los contratos y las comisiones.
+
+</Ficha>
+
+<Ficha etiqueta="El objetivo">
+
+Que capturar un contrato fuera más ágil y que fuera menos probable olvidar un pago, un documento o un beneficio del nuevo socio.
+
+</Ficha>
+
+<Ficha etiqueta="Mi contribución">
+
+Participé en entrevistas, definí las fases con mi equipo y diseñé la estructura que muestra qué está completo y qué falta para cerrar un contrato.
+
+</Ficha>
+
+<Ficha etiqueta="Alcance del proyecto" ancha>
+<Datos descripcion="Alcance del proyecto">
+  <Dato valor="2">sistemas internos: contratos y comisiones.</Dato>
+  <Dato valor="5">entrevistas en línea con quienes los usan a diario.</Dato>
+  <Dato etiqueta="Duración" valor="~8 semanas">de julio a septiembre de 2021, como equipo externo.</Dato>
+</Datos>
+</Ficha>
+
+</Contexto>
+
+<Seccion titulo="El reto" menu="Reto">
+
+<Hallazgo>Rediseñar un negocio que no podíamos ir a ver</Hallazgo>
+
+Esto fue lo más difícil. No pudimos visitar el hotel ni hacer pruebas de campo, y el acceso a las personas era limitado. Entendimos el negocio con tres videos y entrevistas en línea.
+
+La venta tampoco pasaba en un día, y en cada momento atendía al huésped alguien distinto:
+
+<Iteracion>
+<Cambio titulo="Invitación">
+
+Una comida para hablarle de los paquetes y los precios.
+
+</Cambio>
+<Cambio titulo="Experiencia">
+
+Un regalo de lo que incluía el paquete, para que se animara.
+
+</Cambio>
+<Cambio titulo="Contrato">
+
+Elegir entre 25 programas y 9 tipos de venta, y reunir enganche, identificación y firma. Podía tardar hasta una semana.
+
+</Cambio>
+</Iteracion>
+
+Todo tenía que cerrarse durante la estancia. Una vez que el huésped se iba, costaba más contactarlo y convencerlo. Y sin un documento firmado, la venta se podía cancelar.
+
+</Seccion>
+
+<Seccion titulo="Lo que encontramos" menu="Hallazgos">
+
+<Hallazgo>Hasta 40 minutos, de pestaña en pestaña</Hallazgo>
+
+Una afiliación sencilla tomaba de 15 a 20 minutos. Una más compleja, como ampliar una membresía, 40 o más. Quienes lo usaban ya lo dominaban, pero a base de costumbre. En comisiones nos contaron que nunca habían tenido un usuario nuevo.
+
+<Imagen
+  src="/imagenes/project3/investigacion.png"
+  alt="Sistema anterior durante una entrevista en línea: pestañas arriba, abajo y a los lados, con muchos campos encimados"
+  pie="El sistema anterior, en una de las entrevistas. Hay pestañas arriba, abajo y a los lados. Los datos personales están cubiertos."
+/>
+
+<Tarjetas>
+<Tarjeta etiqueta="Orden" titulo="La información estaba repartida">
+
+Los mismos campos se repetían en distintos módulos, sin una jerarquía que dijera por dónde seguir.
+
+</Tarjeta>
+<Tarjeta etiqueta="Olvidos" titulo="Era fácil no regresar">
+
+Los paquetes y las provisiones vivían en pestañas distintas. A veces se les olvidaba volver a marcarlos.
+
+</Tarjeta>
+<Tarjeta etiqueta="Errores" titulo="El sistema llenaba datos por ti">
+
+El idioma o la nacionalidad se llenaban solos. Con la prisa nadie los revisaba, y el contrato se imprimía mal.
+
+</Tarjeta>
+</Tarjetas>
+
+<Destacado etiqueta="Lo que entendimos">
+
+El error no aparecía al capturar, sino al imprimir. Para entonces había que regresar a buscar qué faltaba.
+
+</Destacado>
+
+</Seccion>
+
+<Seccion titulo="Ordenar el proceso" menu="Fases" destello="anil">
+
+<Hallazgo>De pestañas sueltas a cinco fases</Hallazgo>
+
+En equipo agrupamos la información en el orden en que se necesita para llegar al contrato: contacto, programa, copropietarios, detalle de cuenta y beneficios. La sexta pestaña es imprimir.
+
+<Imagen
+  src="/imagenes/project3/fases.webp"
+  alt="Wireframe del nuevo sistema con las fases Contact, Program, Co Owners, Account Detail, Amenities y Print"
+  pie="Las fases siempre están a la vista. Paquetes, promociones y provisiones ahora viven juntos, en Amenities."
+/>
+
+</Seccion>
+
+<Seccion titulo="La idea central" menu="Imprimir" destello="verde">
+
+<Hallazgo>No se imprime hasta que esté completo</Hallazgo>
+
+Las fases ordenaban el trabajo, pero no avisaban si algo faltaba. Propuse que la última pantalla lo dijera: un avance general, uno por fase y el botón de imprimir apagado hasta completar lo necesario.
+
+Las donas de progreso ya eran parte de los componentes del cliente. Lo que hice fue usarlas por fase y conectarlas con la impresión.
+
+<Imagen
+  src="/imagenes/project3/avance.webp"
+  alt="Pantalla Progress Print: 45% de avance general, cinco fases con su porcentaje y el botón Print deshabilitado"
+  pie="Con 45% de avance, el botón de imprimir está apagado. Cada fase muestra cuánto lleva."
+/>
+
+Así, la pregunta dejaba de ser "¿ya estará todo?". El sistema respondía antes de que el contrato saliera de la impresora y, si algo estaba mal, señalaba el error en el formulario.
+
+<Tarjetas columnas={2}>
+  <Decision
+    etiqueta="Decisión 1"
+    que="Bloquear la impresión"
+    porque="era el último momento para evitar un contrato incompleto."
+    sacrificio="la libertad de imprimir en cualquier momento."
+  />
+  <Decision
+    etiqueta="Decisión 2"
+    que="Separar lo obligatorio de lo que puede esperar"
+    porque="no todos los datos hacían falta para cerrar el contrato."
+    sacrificio="capturar todo en una sola pasada."
+  />
+  <Decision
+    etiqueta="Decisión 3"
+    que="Juntar los beneficios en una fase"
+    porque="estaban en pestañas distintas y a veces se olvidaba marcarlos."
+  />
+  <Decision
+    etiqueta="Decisión 4"
+    que="Pedir el idioma al inicio y no adivinar la nacionalidad"
+    porque="el sistema los llenaba solo y, con la prisa, nadie los revisaba."
+  />
+</Tarjetas>
+
+</Seccion>
+
+<Seccion titulo="El segundo sistema" menu="Comisiones" destello="anil">
+
+<Hallazgo>Comisiones: respetar lo que ya les servía</Hallazgo>
+
+El segundo sistema calcula cuánto le toca a cada persona que participó en una venta. Las reglas cambian según el enganche, los beneficios otorgados y el área, así que también lo dividimos en etapas.
+
+Por eso importaba tanto saber quién participó. Si alguien había llevado seis parejas a una presentación y el sistema contaba cinco, había que revisar y recalcular. Y si olvidaban registrar a un vendedor, al agregarlo cambiaba lo que cobraban los demás.
+
+<Imagen
+  src="/imagenes/project3/comisiones.webp"
+  alt="Mapa del proceso de comisiones en cinco fases, de la captura del periodo al cierre de nómina"
+  pie="El mapa que hizo el equipo: cinco fases, del nuevo periodo al cierre de nómina."
+/>
+
+<Tarjetas columnas={2}>
+  <Decision
+    etiqueta="Decisión 5"
+    que="Conservar las tablas"
+    porque="quienes lo usaban pidieron seguir viendo la información como la conocían."
+    sacrificio="un cambio visual más grande."
+  />
+<Tarjeta etiqueta="Un límite que descubrimos" titulo="Cuatro personas, tres espacios">
+
+Cuando los entrevistamos les acababa de pasar: cuatro personas atendieron a la misma pareja y esa posición solo tenía tres espacios. El límite venía de otro sistema.
+
+</Tarjeta>
+</Tarjetas>
+
+</Seccion>
+
+<Seccion titulo="Resultado" destello="accent">
+
+<Hallazgo>Más control y claridad; el impacto no lo medimos</Hallazgo>
+
+Entregamos los flujos, los wireframes y un sistema de diseño base, y validamos las pantallas con usuarios de cada sistema.
+
+<Tarjetas columnas={2}>
+<Tarjeta etiqueta="Contratos" titulo="Más control del proceso">
+
+Una auxiliar nos dijo que la nueva estructura le ayudaría a tener más control y más claridad sobre la información que estaba llenando.
+
+</Tarjeta>
+<Tarjeta etiqueta="Comisiones" titulo="Les resultaba familiar">
+
+Una usuaria comentó que la estructura coincidía con su sistema actual y que le sería útil.
+
+</Tarjeta>
+</Tarjetas>
+
+El rediseño se llegó a usar, pero como equipo externo no recibimos datos. Hoy pediría dos desde el inicio: cuánto tarda una afiliación y cuántos contratos se corrigen después de imprimir.
+
+</Seccion>
+
+<Seccion titulo="Cierre" cierre destello="accent">
+
+> No todo se resuelve con más pantallas o menos pasos.
+
+Muchos "errores de captura" son consecuencia de un proceso que no muestra lo que falta. Cuando un flujo es crítico, el diseño debe hacer visible el riesgo, incluso si eso implica frenar el avance.
+
+</Seccion>

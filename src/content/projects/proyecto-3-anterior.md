@@ -1,4 +1,6 @@
 ---
+# Versión anterior (7 de noviembre de 2026). Solo se ve en local, para comparar; no se publica.
+draftOf: 'proyecto-3'
 title: 'Pagos y Comisiones'
 date: 2021-06-11
 cover: '/src/images/projects/proyecto-3/proy-3-banner.jpg'
