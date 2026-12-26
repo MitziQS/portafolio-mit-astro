@@ -1,5 +1,6 @@
 ---
-// Comparador local: caso actual a la izquierda, propuesta a la derecha. No se publica.
+// Comparador local, no se publica.
+// /comparar/<caso>/ muestra la versión anterior y la actual; los demás borradores se abren con su propio nombre.
 import { getCollection } from 'astro:content'
 
 export async function getStaticPaths() {
@@ -9,17 +10,24 @@ export async function getStaticPaths() {
     ({ data }) => data.draftOf !== undefined
   )
   return drafts.map((draft) => ({
-    params: { slug: draft.data.draftOf },
-    props: { draft: draft.slug }
+    params: {
+      slug: draft.slug.endsWith('-anterior') ? draft.data.draftOf : draft.slug
+    },
+    props: { draft: draft.slug, project: draft.data.draftOf }
   }))
 }
 
-const { slug } = Astro.params
-const { draft } = Astro.props
-const versions = [
-  { name: 'Actual', src: `/projects/${slug}/` },
-  { name: 'Propuesta', src: `/projects/${draft}/` }
-]
+const { draft, project } = Astro.props
+const esAnterior = draft.endsWith('-anterior')
+const actual = {
+  name: esAnterior ? 'Ahora' : 'Actual',
+  src: `/projects/${project}/`
+}
+const otra = {
+  name: esAnterior ? 'Antes' : 'Propuesta',
+  src: `/projects/${draft}/`
+}
+const versions = esAnterior ? [otra, actual] : [actual, otra]
 ---
 
 <!doctype html>
@@ -28,7 +36,7 @@ const versions = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
-    <title>Comparar: actual y propuesta</title>
+    <title>Comparar versiones</title>
   </head>
   <body>
     {

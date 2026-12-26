@@ -5,7 +5,7 @@ estaban como datos de ejemplo. Ya están en `src/content/projects/proyecto-1.md`
 
 - Borrador anterior: `src/content/projects/proyecto-1-propuesta.md`
   (solo local, `draftOf: 'proyecto-1'`). Ya no tiene nada por recuperar.
-- Comparar en local: `npm run dev` y abrir `/comparar/proyecto-1/`
+- Comparar en local: `npm run dev` y abrir `/comparar/proyecto-1-propuesta/`
 
 ## Datos validados por Mitzi
 
